@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="990" viewBox="0 0 640 990" role="img" aria-labelledby="title desc">
 <title id="title">GitHub, in context.</title>
-<desc id="desc">Public calendar contributions from 2026-06-01 to 2026-11-28: 785. Code composition by GitHub language bytes: {&quot;Rust&quot;: 3630456, &quot;TypeScript&quot;: 2934983, &quot;Java&quot;: 1065339, &quot;HTML&quot;: 895952, &quot;Svelte&quot;: 869795, &quot;C#&quot;: 632327, &quot;CSS&quot;: 513961, &quot;JavaScript&quot;: 475892, &quot;Python&quot;: 202263, &quot;SCSS&quot;: 58566, &quot;PowerShell&quot;: 52989, &quot;C&quot;: 24101, &quot;C++&quot;: 23911, &quot;Shell&quot;: 12743, &quot;Kotlin&quot;: 3408, &quot;Ruby&quot;: 1431, &quot;Swift&quot;: 1234, &quot;Batchfile&quot;: 808, &quot;Go&quot;: 611, &quot;Dockerfile&quot;: 179}. Current month is partial. Language bytes are not proficiency.</desc>
+<desc id="desc">Public calendar contributions from 2026-06-01 to 2026-11-29: 785. Code composition by GitHub language bytes: {&quot;Rust&quot;: 3630456, &quot;TypeScript&quot;: 2934983, &quot;Java&quot;: 1065339, &quot;HTML&quot;: 895952, &quot;Svelte&quot;: 869795, &quot;C#&quot;: 632327, &quot;CSS&quot;: 513961, &quot;JavaScript&quot;: 475892, &quot;Python&quot;: 202263, &quot;SCSS&quot;: 58566, &quot;PowerShell&quot;: 52989, &quot;C&quot;: 24101, &quot;C++&quot;: 23911, &quot;Shell&quot;: 12743, &quot;Kotlin&quot;: 3408, &quot;Ruby&quot;: 1431, &quot;Swift&quot;: 1234, &quot;Batchfile&quot;: 808, &quot;Go&quot;: 611, &quot;Dockerfile&quot;: 179}. Current month is partial. Language bytes are not proficiency.</desc>
 <rect width="640" height="990" rx="24" fill="#10151c"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="36" y="49" font-size="14" fill="#c5f277" font-weight="700" letter-spacing="1.6">ACTIVITY / CODE COMPOSITION</text>
 <text x="36" y="96" font-size="34" fill="#f2f5f0" font-weight="700" >GitHub, in context.</text>
-<text x="36" y="124" font-size="14" fill="#a2adba" font-weight="400" >UPDATED 2026-11-28</text>
+<text x="36" y="124" font-size="14" fill="#a2adba" font-weight="400" >UPDATED 2026-11-29</text>
 <text x="36" y="170" font-size="21" fill="#f2f5f0" font-weight="600" >Visible contributions</text>
 <text x="36" y="201" font-size="16" fill="#a2adba" font-weight="400" >785 contributions  /  52 active days</text>
 <path d="M69 372H604" stroke="#2a3542"/>
