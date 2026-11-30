@@ -1,7 +1,7 @@
 # Open-source contributions
 
 <!-- OSS:START -->
-## Accepted upstream · 2026-11-29
+## Accepted upstream · 2026-11-30
 
 **206 merged PRs across 94 external projects**, out of **225 total public merged PRs** including my own repositories.
 
@@ -11,10 +11,10 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 312,921 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,589 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,201 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,126 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313,065 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,598 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,231 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,137 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,128 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 | [immerjs/immer](https://github.com/immerjs/immer) | 29,006 | 1 | [fix: snapshot the iteration range of optimised array searches (#1334)](https://github.com/immerjs/immer/pull/1334) |
 
