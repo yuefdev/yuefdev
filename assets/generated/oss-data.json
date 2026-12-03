@@ -1,15 +1,15 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 225,
-  "upstream_merged": 206,
-  "upstream_repositories": 94,
+  "total_merged": 229,
+  "upstream_merged": 209,
+  "upstream_repositories": 97,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 315261,
+      "stars": 315864,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122887,
+      "stars": 122581,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 88582,
+      "stars": 88702,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64362,
+      "stars": 64435,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47184,
+      "stars": 47186,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -77,9 +77,23 @@
       }
     },
     {
+      "name": "agno-agi/agno",
+      "url": "https://github.com/agno-agi/agno",
+      "stars": 43379,
+      "language": "Python",
+      "merged": 1,
+      "latest": {
+        "repository": "agno-agi/agno",
+        "number": 12118,
+        "title": "[fix] Preserve dotted CSV names when reading streams",
+        "url": "https://github.com/agno-agi/agno/pull/12118",
+        "merged_at": "2026-12-03T10:19:07Z"
+      }
+    },
+    {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 29005,
+      "stars": 29007,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -93,7 +107,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24474,
+      "stars": 24471,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -107,7 +121,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24147,
+      "stars": 24153,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -121,7 +135,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22295,
+      "stars": 22291,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -135,7 +149,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21482,
+      "stars": 21505,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -163,7 +177,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19506,
+      "stars": 19504,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -177,7 +191,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16424,
+      "stars": 16439,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -191,7 +205,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16391,
+      "stars": 16397,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -205,7 +219,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 14998,
+      "stars": 14999,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +233,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 13988,
+      "stars": 13997,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -231,9 +245,23 @@
       }
     },
     {
+      "name": "neuml/txtai",
+      "url": "https://github.com/neuml/txtai",
+      "stars": 13770,
+      "language": "Python",
+      "merged": 1,
+      "latest": {
+        "repository": "neuml/txtai",
+        "number": 1764,
+        "title": "Fix SQL clauses that start with a unary operator",
+        "url": "https://github.com/neuml/txtai/pull/1764",
+        "merged_at": "2026-12-03T21:21:19Z"
+      }
+    },
+    {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13463,
+      "stars": 13466,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -247,7 +275,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12450,
+      "stars": 12452,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -275,7 +303,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10040,
+      "stars": 10045,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -303,7 +331,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7534,
+      "stars": 7535,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -317,7 +345,7 @@
     {
       "name": "caarlos0/env",
       "url": "https://github.com/caarlos0/env",
-      "stars": 6365,
+      "stars": 6364,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -345,7 +373,7 @@
     {
       "name": "duke-git/lancet",
       "url": "https://github.com/duke-git/lancet",
-      "stars": 5301,
+      "stars": 5302,
       "language": "Go",
       "merged": 45,
       "latest": {
@@ -359,7 +387,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5227,
+      "stars": 5228,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -399,6 +427,20 @@
       }
     },
     {
+      "name": "agentclientprotocol/agent-client-protocol",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol",
+      "stars": 4810,
+      "language": "Rust",
+      "merged": 1,
+      "latest": {
+        "repository": "agentclientprotocol/agent-client-protocol",
+        "number": 3031,
+        "title": "fix(registry): preserve shape dimensions inside agent icons",
+        "url": "https://github.com/agentclientprotocol/agent-client-protocol/pull/3031",
+        "merged_at": "2026-12-03T11:36:58Z"
+      }
+    },
+    {
       "name": "go-ozzo/ozzo-validation",
       "url": "https://github.com/go-ozzo/ozzo-validation",
       "stars": 4158,
@@ -429,7 +471,7 @@
     {
       "name": "itchyny/gojq",
       "url": "https://github.com/itchyny/gojq",
-      "stars": 3823,
+      "stars": 3824,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -457,7 +499,7 @@
     {
       "name": "ARM-software/ComputeLibrary",
       "url": "https://github.com/ARM-software/ComputeLibrary",
-      "stars": 3214,
+      "stars": 3215,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -471,7 +513,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3148,
+      "stars": 3149,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -485,7 +527,7 @@
     {
       "name": "lepture/mistune",
       "url": "https://github.com/lepture/mistune",
-      "stars": 3086,
+      "stars": 3085,
       "language": "Python",
       "merged": 3,
       "latest": {
@@ -555,7 +597,7 @@
     {
       "name": "gookit/goutil",
       "url": "https://github.com/gookit/goutil",
-      "stars": 2365,
+      "stars": 2366,
       "language": "Go",
       "merged": 15,
       "latest": {
@@ -639,7 +681,7 @@
     {
       "name": "huandu/go-sqlbuilder",
       "url": "https://github.com/huandu/go-sqlbuilder",
-      "stars": 1730,
+      "stars": 1729,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -765,7 +807,7 @@
     {
       "name": "paulmach/orb",
       "url": "https://github.com/paulmach/orb",
-      "stars": 1144,
+      "stars": 1145,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -989,7 +1031,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 561,
+      "stars": 562,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1003,7 +1045,7 @@
     {
       "name": "etemesi254/zune-image",
       "url": "https://github.com/etemesi254/zune-image",
-      "stars": 512,
+      "stars": 513,
       "language": "Rust",
       "merged": 2,
       "latest": {
@@ -1045,7 +1087,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 100,
+      "stars": 107,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1324,6 +1366,34 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "neuml/txtai",
+      "number": 1764,
+      "title": "Fix SQL clauses that start with a unary operator",
+      "url": "https://github.com/neuml/txtai/pull/1764",
+      "merged_at": "2026-12-03T21:21:19Z"
+    },
+    {
+      "repository": "yuefdev/ssd-sentinel",
+      "number": 5,
+      "title": "Release v1.12.0: give older Windows HDDs a head start",
+      "url": "https://github.com/yuefdev/ssd-sentinel/pull/5",
+      "merged_at": "2026-12-03T17:19:27Z"
+    },
+    {
+      "repository": "agentclientprotocol/agent-client-protocol",
+      "number": 3031,
+      "title": "fix(registry): preserve shape dimensions inside agent icons",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol/pull/3031",
+      "merged_at": "2026-12-03T11:36:58Z"
+    },
+    {
+      "repository": "agno-agi/agno",
+      "number": 12118,
+      "title": "[fix] Preserve dotted CSV names when reading streams",
+      "url": "https://github.com/agno-agi/agno/pull/12118",
+      "merged_at": "2026-12-03T10:19:07Z"
+    },
     {
       "repository": "wI2L/jsondiff",
       "number": 57,
