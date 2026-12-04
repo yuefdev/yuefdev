@@ -1,9 +1,9 @@
 # Open-source contributions
 
 <!-- OSS:START -->
-## Accepted upstream · 2026-12-03
+## Accepted upstream · 2026-12-04
 
-**209 merged PRs across 97 external projects**, out of **229 total public merged PRs** including my own repositories.
+**210 merged PRs across 98 external projects**, out of **230 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,20 +11,20 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 315,864 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,581 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,702 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,435 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,186 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,379 | 1 | [\[fix\] Preserve dotted CSV names when reading streams (#12118)](https://github.com/agno-agi/agno/pull/12118) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316,224 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,626 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,754 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,477 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,203 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,390 | 1 | [\[fix\] Preserve dotted CSV names when reading streams (#12118)](https://github.com/agno-agi/agno/pull/12118) |
 
 ## Latest upstream merges
 
+- **2026-12-04** · [k2-fsa/sherpa-onnx #4382](https://github.com/k2-fsa/sherpa-onnx/pull/4382) — rust: derive Serialize and Deserialize for OfflineW2vBertCtcModelConfig
 - **2026-12-03** · [neuml/txtai #1764](https://github.com/neuml/txtai/pull/1764) — Fix SQL clauses that start with a unary operator
 - **2026-12-03** · [agentclientprotocol/agent-client-protocol #3031](https://github.com/agentclientprotocol/agent-client-protocol/pull/3031) — fix(registry): preserve shape dimensions inside agent icons
 - **2026-12-03** · [agno-agi/agno #12118](https://github.com/agno-agi/agno/pull/12118) — \[fix\] Preserve dotted CSV names when reading streams
 - **2026-11-23** · [wI2L/jsondiff #57](https://github.com/wI2L/jsondiff/pull/57) — Preserve ignored descendants during rationalisation
-- **2026-11-20** · [rtk-ai/rtk #4047](https://github.com/rtk-ai/rtk/pull/4047) — fix: refresh once-a-day marker files on Windows
 <!-- OSS:END -->
 
 ## Automatic updates and verification

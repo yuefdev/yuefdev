@@ -1,15 +1,15 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 229,
-  "upstream_merged": 209,
-  "upstream_repositories": 97,
+  "total_merged": 230,
+  "upstream_merged": 210,
+  "upstream_repositories": 98,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 315864,
+      "stars": 316224,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122581,
+      "stars": 122626,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 88702,
+      "stars": 88754,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64435,
+      "stars": 64477,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47186,
+      "stars": 47203,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43379,
+      "stars": 43390,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 29007,
+      "stars": 29009,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24471,
+      "stars": 24472,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22291,
+      "stars": 22290,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21505,
+      "stars": 21507,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20246,
+      "stars": 20245,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19504,
+      "stars": 19506,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16439,
+      "stars": 16445,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -203,9 +203,23 @@
       }
     },
     {
+      "name": "k2-fsa/sherpa-onnx",
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "stars": 16431,
+      "language": "C++",
+      "merged": 1,
+      "latest": {
+        "repository": "k2-fsa/sherpa-onnx",
+        "number": 4382,
+        "title": "rust: derive Serialize and Deserialize for OfflineW2vBertCtcModelConfig",
+        "url": "https://github.com/k2-fsa/sherpa-onnx/pull/4382",
+        "merged_at": "2026-12-04T07:25:34Z"
+      }
+    },
+    {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16397,
+      "stars": 16398,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -233,7 +247,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 13997,
+      "stars": 13999,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -247,7 +261,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13770,
+      "stars": 13771,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -261,7 +275,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13466,
+      "stars": 13468,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -289,7 +303,7 @@
     {
       "name": "go-resty/resty",
       "url": "https://github.com/go-resty/resty",
-      "stars": 11830,
+      "stars": 11832,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -331,7 +345,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7535,
+      "stars": 7536,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -373,7 +387,7 @@
     {
       "name": "duke-git/lancet",
       "url": "https://github.com/duke-git/lancet",
-      "stars": 5302,
+      "stars": 5303,
       "language": "Go",
       "merged": 45,
       "latest": {
@@ -401,7 +415,7 @@
     {
       "name": "alecthomas/chroma",
       "url": "https://github.com/alecthomas/chroma",
-      "stars": 5091,
+      "stars": 5092,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -415,7 +429,7 @@
     {
       "name": "olekukonko/tablewriter",
       "url": "https://github.com/olekukonko/tablewriter",
-      "stars": 4824,
+      "stars": 4825,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -429,7 +443,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4810,
+      "stars": 4814,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -541,7 +555,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3032,
+      "stars": 3033,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -583,7 +597,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2690,
+      "stars": 2691,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -611,7 +625,7 @@
     {
       "name": "alexflint/go-arg",
       "url": "https://github.com/alexflint/go-arg",
-      "stars": 2297,
+      "stars": 2298,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -625,7 +639,7 @@
     {
       "name": "gocarina/gocsv",
       "url": "https://github.com/gocarina/gocsv",
-      "stars": 2203,
+      "stars": 2204,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -695,7 +709,7 @@
     {
       "name": "gophertools/requests",
       "url": "https://github.com/gophertools/requests",
-      "stars": 1671,
+      "stars": 1672,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -779,7 +793,7 @@
     {
       "name": "mvdan/xurls",
       "url": "https://github.com/mvdan/xurls",
-      "stars": 1263,
+      "stars": 1264,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -793,7 +807,7 @@
     {
       "name": "dlclark/regexp2",
       "url": "https://github.com/dlclark/regexp2",
-      "stars": 1203,
+      "stars": 1204,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -961,7 +975,7 @@
     {
       "name": "antchfx/xpath",
       "url": "https://github.com/antchfx/xpath",
-      "stars": 742,
+      "stars": 743,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -975,7 +989,7 @@
     {
       "name": "bmatcuk/doublestar",
       "url": "https://github.com/bmatcuk/doublestar",
-      "stars": 731,
+      "stars": 732,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1003,7 +1017,7 @@
     {
       "name": "smallnest/ringbuffer",
       "url": "https://github.com/smallnest/ringbuffer",
-      "stars": 651,
+      "stars": 652,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -1087,7 +1101,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 107,
+      "stars": 112,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1366,6 +1380,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "k2-fsa/sherpa-onnx",
+      "number": 4382,
+      "title": "rust: derive Serialize and Deserialize for OfflineW2vBertCtcModelConfig",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/pull/4382",
+      "merged_at": "2026-12-04T07:25:34Z"
+    },
     {
       "repository": "neuml/txtai",
       "number": 1764,
