@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="990" viewBox="0 0 640 990" role="img" aria-labelledby="title desc">
 <title id="title">GitHub, in context.</title>
-<desc id="desc">Public calendar contributions from 2026-07-01 to 2026-12-03: 785. Code composition by GitHub language bytes: {&quot;Rust&quot;: 3630456, &quot;TypeScript&quot;: 2934983, &quot;Java&quot;: 1065339, &quot;HTML&quot;: 895952, &quot;Svelte&quot;: 869795, &quot;C#&quot;: 632327, &quot;CSS&quot;: 513961, &quot;JavaScript&quot;: 475892, &quot;Python&quot;: 202263, &quot;SCSS&quot;: 58566, &quot;PowerShell&quot;: 52989, &quot;C&quot;: 24101, &quot;C++&quot;: 23911, &quot;Shell&quot;: 12743, &quot;Kotlin&quot;: 3408, &quot;Ruby&quot;: 1431, &quot;Swift&quot;: 1234, &quot;Batchfile&quot;: 808, &quot;Go&quot;: 611, &quot;Dockerfile&quot;: 179}. Current month is partial. Language bytes are not proficiency.</desc>
+<desc id="desc">Public calendar contributions from 2026-07-01 to 2026-12-04: 844. Code composition by GitHub language bytes: {&quot;Rust&quot;: 3656967, &quot;TypeScript&quot;: 2942110, &quot;Java&quot;: 1065339, &quot;HTML&quot;: 896797, &quot;Svelte&quot;: 869795, &quot;C#&quot;: 632327, &quot;CSS&quot;: 513961, &quot;JavaScript&quot;: 476240, &quot;Python&quot;: 202263, &quot;SCSS&quot;: 58566, &quot;PowerShell&quot;: 52989, &quot;C++&quot;: 30246, &quot;C&quot;: 24101, &quot;Shell&quot;: 12743, &quot;Kotlin&quot;: 3408, &quot;Ruby&quot;: 1431, &quot;Swift&quot;: 1234, &quot;Batchfile&quot;: 808, &quot;Go&quot;: 611, &quot;Dockerfile&quot;: 179}. Current month is partial. Language bytes are not proficiency.</desc>
 <rect width="640" height="990" rx="24" fill="#f6f8f3"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="36" y="49" font-size="14" fill="#427519" font-weight="700" letter-spacing="1.6">ACTIVITY / CODE COMPOSITION</text>
 <text x="36" y="96" font-size="34" fill="#17211c" font-weight="700" >GitHub, in context.</text>
-<text x="36" y="124" font-size="14" fill="#59685c" font-weight="400" >UPDATED 2026-12-03</text>
+<text x="36" y="124" font-size="14" fill="#59685c" font-weight="400" >UPDATED 2026-12-04</text>
 <text x="36" y="170" font-size="21" fill="#17211c" font-weight="600" >Visible contributions</text>
-<text x="36" y="201" font-size="16" fill="#59685c" font-weight="400" >785 contributions  /  52 active days</text>
+<text x="36" y="201" font-size="16" fill="#59685c" font-weight="400" >844 contributions  /  54 active days</text>
 <path d="M69 372H604" stroke="#d9e0d2"/>
 <text x="59" y="377" font-size="12" fill="#59685c" font-weight="400" text-anchor="end">0</text>
 <path d="M69 311H604" stroke="#d9e0d2"/>
-<text x="59" y="316" font-size="12" fill="#59685c" font-weight="400" text-anchor="end">285</text>
+<text x="59" y="316" font-size="12" fill="#59685c" font-weight="400" text-anchor="end">265</text>
 <path d="M69 250H604" stroke="#d9e0d2"/>
-<text x="59" y="255" font-size="12" fill="#59685c" font-weight="400" text-anchor="end">570</text>
+<text x="59" y="255" font-size="12" fill="#59685c" font-weight="400" text-anchor="end">530</text>
 <rect x="82.00" y="370.00" width="64.33" height="2.00" rx="5" fill="#427519" opacity="1"><title>2026-07: 0 contributions</title></rect>
 <text x="114.17" y="360" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">0</text>
 <text x="114.17" y="398" font-size="14" fill="#59685c" font-weight="400" text-anchor="middle">Jul</text>
 <rect x="168.33" y="370.00" width="64.33" height="2.00" rx="5" fill="#427519" opacity="1"><title>2026-08: 4 contributions</title></rect>
 <text x="200.5" y="360" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">4</text>
 <text x="200.5" y="398" font-size="14" fill="#59685c" font-weight="400" text-anchor="middle">Aug</text>
-<rect x="254.67" y="334.97" width="64.33" height="37.03" rx="5" fill="#427519" opacity="1"><title>2026-09: 173 contributions</title></rect>
-<text x="286.83" y="324.97" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">173</text>
+<rect x="254.67" y="332.18" width="64.33" height="39.82" rx="5" fill="#427519" opacity="1"><title>2026-09: 173 contributions</title></rect>
+<text x="286.83" y="322.18" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">173</text>
 <text x="286.83" y="398" font-size="14" fill="#59685c" font-weight="400" text-anchor="middle">Sep</text>
-<rect x="341.00" y="251.93" width="64.33" height="120.07" rx="5" fill="#427519" opacity="1"><title>2026-10: 561 contributions</title></rect>
-<text x="373.17" y="241.93" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">561</text>
+<rect x="341.00" y="250.46" width="64.33" height="121.54" rx="5" fill="#427519" opacity="1"><title>2026-10: 528 contributions</title></rect>
+<text x="373.17" y="240.46" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">528</text>
 <text x="373.17" y="398" font-size="14" fill="#59685c" font-weight="400" text-anchor="middle">Oct</text>
-<rect x="427.33" y="361.94" width="64.33" height="10.06" rx="5" fill="#427519" opacity="1"><title>2026-11: 47 contributions</title></rect>
-<text x="459.5" y="351.94" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">47</text>
+<rect x="427.33" y="361.18" width="64.33" height="10.82" rx="5" fill="#427519" opacity="1"><title>2026-11: 47 contributions</title></rect>
+<text x="459.5" y="351.18" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">47</text>
 <text x="459.5" y="398" font-size="14" fill="#59685c" font-weight="400" text-anchor="middle">Nov</text>
-<rect x="513.67" y="370.00" width="64.33" height="2.00" rx="5" fill="#427519" opacity="0.5"><title>2026-12: 0 contributions</title></rect>
-<text x="545.83" y="360" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">0</text>
+<rect x="513.67" y="350.82" width="64.33" height="21.18" rx="5" fill="#427519" opacity="0.5"><title>2026-12: 92 contributions</title></rect>
+<text x="545.83" y="340.82" font-size="14" fill="#17211c" font-weight="600" text-anchor="middle">92</text>
 <text x="545.83" y="398" font-size="14" fill="#59685c" font-weight="400" text-anchor="middle">Dec*</text>
 <text x="36" y="429" font-size="14" fill="#59685c" font-weight="400" >Public calendar  ·  *Current month so far</text>
 <path d="M36 500H604" stroke="#d9e0d2"/>
 <text x="36" y="543" font-size="21" fill="#17211c" font-weight="600" >Languages in my public repositories</text>
 <text x="36" y="574" font-size="16" fill="#59685c" font-weight="400" >19 repositories  /  forks excluded</text>
-<rect x="36.000" y="596" width="180.871" height="17" fill="#a5d95f"><title>Rust: 3,630,456 bytes</title></rect>
-<rect x="216.871" y="596" width="146.222" height="17" fill="#73b9ef"><title>TypeScript: 2,934,983 bytes</title></rect>
-<rect x="363.093" y="596" width="53.076" height="17" fill="#bd9ae8"><title>Java: 1,065,339 bytes</title></rect>
-<rect x="416.169" y="596" width="44.637" height="17" fill="#e6ad6b"><title>HTML: 895,952 bytes</title></rect>
-<rect x="460.805" y="596" width="43.334" height="17" fill="#e77f90"><title>Svelte: 869,795 bytes</title></rect>
-<rect x="504.139" y="596" width="99.861" height="17" fill="#8d9daf"><title>Other: 2,004,424 bytes</title></rect>
+<rect x="36.000" y="596" width="181.536" height="17" fill="#a5d95f"><title>Rust: 3,656,967 bytes</title></rect>
+<rect x="217.536" y="596" width="146.050" height="17" fill="#73b9ef"><title>TypeScript: 2,942,110 bytes</title></rect>
+<rect x="363.586" y="596" width="52.885" height="17" fill="#bd9ae8"><title>Java: 1,065,339 bytes</title></rect>
+<rect x="416.471" y="596" width="44.518" height="17" fill="#e6ad6b"><title>HTML: 896,797 bytes</title></rect>
+<rect x="460.989" y="596" width="43.178" height="17" fill="#e77f90"><title>Svelte: 869,795 bytes</title></rect>
+<rect x="504.166" y="596" width="99.834" height="17" fill="#8d9daf"><title>Other: 2,011,107 bytes</title></rect>
 <circle cx="41" cy="645" r="5" fill="#a5d95f"/>
 <text x="58" y="650" font-size="17" fill="#17211c" font-weight="400" >Rust</text>
-<text x="604" y="650" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">31.8%</text>
+<text x="604" y="650" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">32.0%</text>
 <circle cx="41" cy="686" r="5" fill="#73b9ef"/>
 <text x="58" y="691" font-size="17" fill="#17211c" font-weight="400" >TypeScript</text>
 <text x="604" y="691" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">25.7%</text>
@@ -53,7 +53,7 @@
 <text x="604" y="732" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">9.3%</text>
 <circle cx="41" cy="768" r="5" fill="#e6ad6b"/>
 <text x="58" y="773" font-size="17" fill="#17211c" font-weight="400" >HTML</text>
-<text x="604" y="773" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">7.9%</text>
+<text x="604" y="773" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">7.8%</text>
 <circle cx="41" cy="809" r="5" fill="#e77f90"/>
 <text x="58" y="814" font-size="17" fill="#17211c" font-weight="400" >Svelte</text>
 <text x="604" y="814" font-size="17" fill="#59685c" font-weight="400" text-anchor="end">7.6%</text>
