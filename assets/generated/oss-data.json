@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-04",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 230,
-  "upstream_merged": 210,
+  "total_merged": 231,
+  "upstream_merged": 211,
   "upstream_repositories": 98,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 316224,
+      "stars": 316498,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122626,
+      "stars": 122640,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 88754,
+      "stars": 88803,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64477,
+      "stars": 64502,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47203,
+      "stars": 47214,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43390,
+      "stars": 43393,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 29009,
+      "stars": 29008,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24472,
+      "stars": 24474,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24153,
+      "stars": 24154,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22290,
+      "stars": 22291,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21507,
+      "stars": 21516,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16445,
+      "stars": 16448,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16431,
+      "stars": 16439,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16398,
+      "stars": 16399,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 14999,
+      "stars": 14998,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 13999,
+      "stars": 14002,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13468,
+      "stars": 13467,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12452,
+      "stars": 12455,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "go-resty/resty",
       "url": "https://github.com/go-resty/resty",
-      "stars": 11832,
+      "stars": 11833,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -333,13 +333,13 @@
       "url": "https://github.com/PyGithub/PyGithub",
       "stars": 7826,
       "language": "Python",
-      "merged": 1,
+      "merged": 2,
       "latest": {
         "repository": "PyGithub/PyGithub",
-        "number": 3596,
-        "title": "Document refreshing cached objects with update",
-        "url": "https://github.com/PyGithub/PyGithub/pull/3596",
-        "merged_at": "2026-11-17T20:20:43Z"
+        "number": 3597,
+        "title": "Reject a zero step slice in `PaginatedList`",
+        "url": "https://github.com/PyGithub/PyGithub/pull/3597",
+        "merged_at": "2026-12-04T14:42:10Z"
       }
     },
     {
@@ -415,7 +415,7 @@
     {
       "name": "alecthomas/chroma",
       "url": "https://github.com/alecthomas/chroma",
-      "stars": 5092,
+      "stars": 5093,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4814,
+      "stars": 4816,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -527,7 +527,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3149,
+      "stars": 3150,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3033,
+      "stars": 3035,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -793,7 +793,7 @@
     {
       "name": "mvdan/xurls",
       "url": "https://github.com/mvdan/xurls",
-      "stars": 1264,
+      "stars": 1265,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1045,7 +1045,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 562,
+      "stars": 563,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1171,7 +1171,7 @@
     {
       "name": "chinthanasathyajithcs/qpaste",
       "url": "https://github.com/chinthanasathyajithcs/qpaste",
-      "stars": 20,
+      "stars": 21,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -1185,7 +1185,7 @@
     {
       "name": "onurbaydas/VirtoMir",
       "url": "https://github.com/onurbaydas/VirtoMir",
-      "stars": 19,
+      "stars": 20,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1380,6 +1380,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "PyGithub/PyGithub",
+      "number": 3597,
+      "title": "Reject a zero step slice in `PaginatedList`",
+      "url": "https://github.com/PyGithub/PyGithub/pull/3597",
+      "merged_at": "2026-12-04T14:42:10Z"
+    },
     {
       "repository": "k2-fsa/sherpa-onnx",
       "number": 4382,
