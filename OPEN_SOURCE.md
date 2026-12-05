@@ -11,12 +11,12 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316,627 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,337 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,821 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,510 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,216 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,394 | 1 | [\[fix\] Preserve dotted CSV names when reading streams (#12118)](https://github.com/agno-agi/agno/pull/12118) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316,779 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,357 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 88,844 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,522 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,222 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,398 | 1 | [\[fix\] Preserve dotted CSV names when reading streams (#12118)](https://github.com/agno-agi/agno/pull/12118) |
 
 ## Latest upstream merges
 
