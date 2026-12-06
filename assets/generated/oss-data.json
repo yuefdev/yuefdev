@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
   "total_merged": 231,
   "upstream_merged": 211,
@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 317013,
+      "stars": 317148,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122386,
+      "stars": 122402,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 88872,
+      "stars": 88890,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64539,
+      "stars": 64556,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47230,
+      "stars": 47234,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43397,
+      "stars": 43400,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24475,
+      "stars": 24478,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24158,
+      "stars": 24160,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21533,
+      "stars": 21539,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19517,
+      "stars": 19522,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16461,
+      "stars": 16465,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16460,
+      "stars": 16462,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16406,
+      "stars": 16407,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14010,
+      "stars": 14012,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13778,
+      "stars": 13782,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -427,6 +427,20 @@
       }
     },
     {
+      "name": "agentclientprotocol/agent-client-protocol",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol",
+      "stars": 4825,
+      "language": "Rust",
+      "merged": 1,
+      "latest": {
+        "repository": "agentclientprotocol/agent-client-protocol",
+        "number": 3031,
+        "title": "fix(registry): preserve shape dimensions inside agent icons",
+        "url": "https://github.com/agentclientprotocol/agent-client-protocol/pull/3031",
+        "merged_at": "2026-12-03T11:36:58Z"
+      }
+    },
+    {
       "name": "olekukonko/tablewriter",
       "url": "https://github.com/olekukonko/tablewriter",
       "stars": 4825,
@@ -438,20 +452,6 @@
         "title": "Keep text after OSC string terminators",
         "url": "https://github.com/olekukonko/tablewriter/pull/345",
         "merged_at": "2026-10-27T11:42:24Z"
-      }
-    },
-    {
-      "name": "agentclientprotocol/agent-client-protocol",
-      "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4824,
-      "language": "Rust",
-      "merged": 1,
-      "latest": {
-        "repository": "agentclientprotocol/agent-client-protocol",
-        "number": 3031,
-        "title": "fix(registry): preserve shape dimensions inside agent icons",
-        "url": "https://github.com/agentclientprotocol/agent-client-protocol/pull/3031",
-        "merged_at": "2026-12-03T11:36:58Z"
       }
     },
     {
@@ -527,7 +527,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3151,
+      "stars": 3152,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3037,
+      "stars": 3038,
       "language": "Go",
       "merged": 1,
       "latest": {
