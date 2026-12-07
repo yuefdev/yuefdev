@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-07",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 232,
-  "upstream_merged": 212,
-  "upstream_repositories": 99,
+  "total_merged": 233,
+  "upstream_merged": 213,
+  "upstream_repositories": 100,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 317719,
+      "stars": 317899,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122482,
+      "stars": 122527,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 88972,
+      "stars": 88996,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64623,
+      "stars": 64647,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61151,
+      "stars": 61165,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47254,
+      "stars": 47262,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43411,
+      "stars": 43413,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 29001,
+      "stars": 29000,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24161,
+      "stars": 24163,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21555,
+      "stars": 21559,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19531,
+      "stars": 19533,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16475,
+      "stars": 16480,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16474,
+      "stars": 16478,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16406,
+      "stars": 16408,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14019,
+      "stars": 14022,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13792,
+      "stars": 13798,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13471,
+      "stars": 13472,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12458,
+      "stars": 12461,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5228,
+      "stars": 5229,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "alecthomas/chroma",
       "url": "https://github.com/alecthomas/chroma",
-      "stars": 5095,
+      "stars": 5096,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4832,
+      "stars": 4833,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -471,7 +471,7 @@
     {
       "name": "go-ozzo/ozzo-validation",
       "url": "https://github.com/go-ozzo/ozzo-validation",
-      "stars": 4159,
+      "stars": 4160,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -483,9 +483,23 @@
       }
     },
     {
+      "name": "aurelio-labs/semantic-router",
+      "url": "https://github.com/aurelio-labs/semantic-router",
+      "stars": 4068,
+      "language": "Python",
+      "merged": 1,
+      "latest": {
+        "repository": "aurelio-labs/semantic-router",
+        "number": 882,
+        "title": "feat: add typed decision router answers",
+        "url": "https://github.com/aurelio-labs/semantic-router/pull/882",
+        "merged_at": "2026-12-07T03:25:08Z"
+      }
+    },
+    {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3989,
+      "stars": 3990,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -611,7 +625,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2691,
+      "stars": 2690,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -639,7 +653,7 @@
     {
       "name": "alexflint/go-arg",
       "url": "https://github.com/alexflint/go-arg",
-      "stars": 2299,
+      "stars": 2300,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -947,7 +961,7 @@
     {
       "name": "antchfx/htmlquery",
       "url": "https://github.com/antchfx/htmlquery",
-      "stars": 783,
+      "stars": 784,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1115,7 +1129,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 116,
+      "stars": 118,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1394,6 +1408,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "aurelio-labs/semantic-router",
+      "number": 882,
+      "title": "feat: add typed decision router answers",
+      "url": "https://github.com/aurelio-labs/semantic-router/pull/882",
+      "merged_at": "2026-12-07T03:25:08Z"
+    },
     {
       "repository": "rust-unofficial/awesome-rust",
       "number": 3166,
