@@ -1,15 +1,15 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 231,
-  "upstream_merged": 211,
-  "upstream_repositories": 98,
+  "total_merged": 232,
+  "upstream_merged": 212,
+  "upstream_repositories": 99,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 317571,
+      "stars": 317719,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122475,
+      "stars": 122482,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 88953,
+      "stars": 88972,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64607,
+      "stars": 64623,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -63,9 +63,23 @@
       }
     },
     {
+      "name": "rust-unofficial/awesome-rust",
+      "url": "https://github.com/rust-unofficial/awesome-rust",
+      "stars": 61151,
+      "language": "Rust",
+      "merged": 1,
+      "latest": {
+        "repository": "rust-unofficial/awesome-rust",
+        "number": 3166,
+        "title": "Add yuefdev/ssd-sentinel to System tools",
+        "url": "https://github.com/rust-unofficial/awesome-rust/pull/3166",
+        "merged_at": "2026-12-06T21:30:13Z"
+      }
+    },
+    {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47248,
+      "stars": 47254,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -79,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43407,
+      "stars": 43411,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24479,
+      "stars": 24480,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -121,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24160,
+      "stars": 24161,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -149,7 +163,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21553,
+      "stars": 21555,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -177,7 +191,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19530,
+      "stars": 19531,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -191,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16474,
+      "stars": 16475,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -205,7 +219,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16471,
+      "stars": 16474,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +233,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16407,
+      "stars": 16406,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -233,7 +247,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 15000,
+      "stars": 15001,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -247,7 +261,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14014,
+      "stars": 14019,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -261,7 +275,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13788,
+      "stars": 13792,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -275,7 +289,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13470,
+      "stars": 13471,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -429,7 +443,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4831,
+      "stars": 4832,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -485,7 +499,7 @@
     {
       "name": "itchyny/gojq",
       "url": "https://github.com/itchyny/gojq",
-      "stars": 3824,
+      "stars": 3825,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -625,7 +639,7 @@
     {
       "name": "alexflint/go-arg",
       "url": "https://github.com/alexflint/go-arg",
-      "stars": 2298,
+      "stars": 2299,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1003,7 +1017,7 @@
     {
       "name": "mattn/go-runewidth",
       "url": "https://github.com/mattn/go-runewidth",
-      "stars": 730,
+      "stars": 731,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1017,7 +1031,7 @@
     {
       "name": "smallnest/ringbuffer",
       "url": "https://github.com/smallnest/ringbuffer",
-      "stars": 652,
+      "stars": 653,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -1045,7 +1059,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 565,
+      "stars": 566,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1185,7 +1199,7 @@
     {
       "name": "onurbaydas/VirtoMir",
       "url": "https://github.com/onurbaydas/VirtoMir",
-      "stars": 20,
+      "stars": 21,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1380,6 +1394,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "rust-unofficial/awesome-rust",
+      "number": 3166,
+      "title": "Add yuefdev/ssd-sentinel to System tools",
+      "url": "https://github.com/rust-unofficial/awesome-rust/pull/3166",
+      "merged_at": "2026-12-06T21:30:13Z"
+    },
     {
       "repository": "PyGithub/PyGithub",
       "number": 3597,
