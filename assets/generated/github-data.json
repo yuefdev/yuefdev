@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "period_start": "2026-07-01",
   "contribution_source": "https://github.com/yuefdev?tab=overview",
   "contribution_scope": "Counts visible on the public GitHub calendar; current month is partial. These can include anonymized private counts if enabled by the profile owner.",
@@ -8,12 +8,12 @@
     "2026-07": 0,
     "2026-08": 4,
     "2026-09": 173,
-    "2026-10": 527,
+    "2026-10": 520,
     "2026-11": 47,
-    "2026-12": 95
+    "2026-12": 110
   },
-  "total_contributions": 846,
-  "active_days": 55,
+  "total_contributions": 854,
+  "active_days": 56,
   "language_scope": "GitHub language bytes across owned public, non-fork repositories with detected languages. Includes vendored or generated code counted by GitHub. Not a proficiency score.",
   "language_repositories": [
     "yuefdev/agent-lcd",
@@ -25,6 +25,7 @@
     "yuefdev/lol-hextech-roulette",
     "yuefdev/minecraft-ai-translator",
     "yuefdev/mix-flip-ruyi-rom-research",
+    "yuefdev/omo-glass",
     "yuefdev/opencode-muse-multi-auth",
     "yuefdev/questbridge-amd",
     "yuefdev/riftengine",
@@ -37,14 +38,14 @@
     "yuefdev/yuefdev.github.io"
   ],
   "language_bytes": {
-    "Rust": 3656967,
-    "TypeScript": 2942110,
+    "TypeScript": 4932964,
+    "Rust": 3691162,
     "Java": 1065339,
-    "HTML": 896797,
+    "HTML": 897804,
     "Svelte": 869795,
     "C#": 632327,
-    "CSS": 513961,
-    "JavaScript": 476240,
+    "CSS": 533482,
+    "JavaScript": 482326,
     "Python": 202263,
     "SCSS": 58566,
     "PowerShell": 52989,
@@ -52,9 +53,9 @@
     "C": 24101,
     "Shell": 12743,
     "Kotlin": 3408,
+    "Batchfile": 1534,
     "Ruby": 1431,
     "Swift": 1234,
-    "Batchfile": 808,
     "Go": 611,
     "Dockerfile": 179
   }
