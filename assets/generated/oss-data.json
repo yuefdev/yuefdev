@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-11",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 235,
-  "upstream_merged": 215,
-  "upstream_repositories": 102,
+  "total_merged": 237,
+  "upstream_merged": 217,
+  "upstream_repositories": 103,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 320958,
+      "stars": 321326,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122583,
+      "stars": 122611,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 89459,
+      "stars": 89568,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 64933,
+      "stars": 64984,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61286,
+      "stars": 61304,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47337,
+      "stars": 47356,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43458,
+      "stars": 43463,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24498,
+      "stars": 24499,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24180,
+      "stars": 24186,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22297,
+      "stars": 22299,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21585,
+      "stars": 21593,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19545,
+      "stars": 19546,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16569,
+      "stars": 16584,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16508,
+      "stars": 16510,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16421,
+      "stars": 16426,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 15003,
+      "stars": 15002,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14063,
+      "stars": 14068,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13831,
+      "stars": 13835,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13478,
+      "stars": 13477,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12470,
+      "stars": 12471,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10055,
+      "stars": 10056,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "PyGithub/PyGithub",
       "url": "https://github.com/PyGithub/PyGithub",
-      "stars": 7827,
+      "stars": 7826,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7318,
+      "stars": 7328,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -382,6 +382,20 @@
         "title": "fix(xml): strip XML-illegal control characters during entity decoding",
         "url": "https://github.com/adbar/trafilatura/pull/1202",
         "merged_at": "2026-12-07T16:34:52Z"
+      }
+    },
+    {
+      "name": "OHF-Voice/piper1-gpl",
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "stars": 6604,
+      "language": "C++",
+      "merged": 2,
+      "latest": {
+        "repository": "OHF-Voice/piper1-gpl",
+        "number": 416,
+        "title": "Document writing separate WAVs with the Python CLI",
+        "url": "https://github.com/OHF-Voice/piper1-gpl/pull/416",
+        "merged_at": "2026-12-11T17:02:48Z"
       }
     },
     {
@@ -471,7 +485,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4857,
+      "stars": 4861,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -527,7 +541,7 @@
     {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3990,
+      "stars": 3989,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -611,7 +625,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3044,
+      "stars": 3043,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -751,7 +765,7 @@
     {
       "name": "huandu/go-sqlbuilder",
       "url": "https://github.com/huandu/go-sqlbuilder",
-      "stars": 1730,
+      "stars": 1731,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -849,7 +863,7 @@
     {
       "name": "mvdan/xurls",
       "url": "https://github.com/mvdan/xurls",
-      "stars": 1264,
+      "stars": 1265,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -919,7 +933,7 @@
     {
       "name": "ohler55/ojg",
       "url": "https://github.com/ohler55/ojg",
-      "stars": 956,
+      "stars": 957,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -1101,7 +1115,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 571,
+      "stars": 572,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1143,7 +1157,7 @@
     {
       "name": "tracel-ai/burn-onnx",
       "url": "https://github.com/tracel-ai/burn-onnx",
-      "stars": 167,
+      "stars": 166,
       "language": "Rust",
       "merged": 3,
       "latest": {
@@ -1157,7 +1171,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 129,
+      "stars": 132,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1436,6 +1450,20 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "OHF-Voice/piper1-gpl",
+      "number": 416,
+      "title": "Document writing separate WAVs with the Python CLI",
+      "url": "https://github.com/OHF-Voice/piper1-gpl/pull/416",
+      "merged_at": "2026-12-11T17:02:48Z"
+    },
+    {
+      "repository": "OHF-Voice/piper1-gpl",
+      "number": 413,
+      "title": "Test Lithuanian phonemisation in training data preparation",
+      "url": "https://github.com/OHF-Voice/piper1-gpl/pull/413",
+      "merged_at": "2026-12-11T17:02:44Z"
+    },
     {
       "repository": "pterm/pterm",
       "number": 828,
