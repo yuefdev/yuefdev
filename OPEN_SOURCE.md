@@ -1,9 +1,9 @@
 # Open-source contributions
 
 <!-- OSS:START -->
-## Accepted upstream · 2026-12-12
+## Accepted upstream · 2026-12-13
 
-**217 merged PRs across 103 external projects**, out of **239 total public merged PRs** including my own repositories.
+**218 merged PRs across 104 external projects**, out of **240 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,20 +11,20 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,558 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,539 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,633 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,985 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,320 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,337 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,925 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,572 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,716 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,012 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,344 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,345 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 
 ## Latest upstream merges
 
+- **2026-12-12** · [rapidfuzz/RapidFuzz #526](https://github.com/rapidfuzz/RapidFuzz/pull/526) — Document the one-dimensional result of process.cpdist
 - **2026-12-11** · [OHF-Voice/piper1-gpl #416](https://github.com/OHF-Voice/piper1-gpl/pull/416) — Document writing separate WAVs with the Python CLI
 - **2026-12-11** · [OHF-Voice/piper1-gpl #413](https://github.com/OHF-Voice/piper1-gpl/pull/413) — Test Lithuanian phonemisation in training data preparation
 - **2026-12-10** · [pterm/pterm #828](https://github.com/pterm/pterm/pull/828) — fix: preserve slog attributes across chained With calls
 - **2026-12-07** · [adbar/trafilatura #1202](https://github.com/adbar/trafilatura/pull/1202) — fix(xml): strip XML-illegal control characters during entity decoding
-- **2026-12-07** · [aurelio-labs/semantic-router #882](https://github.com/aurelio-labs/semantic-router/pull/882) — feat: add typed decision router answers
 <!-- OSS:END -->
 
 ## Automatic updates and verification
