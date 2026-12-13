@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "period_start": "2026-07-01",
   "contribution_source": "https://github.com/yuefdev?tab=overview",
   "contribution_scope": "Counts visible on the public GitHub calendar; current month is partial. These can include anonymized private counts if enabled by the profile owner.",
@@ -38,14 +38,14 @@
     "yuefdev/yuefdev.github.io"
   ],
   "language_bytes": {
-    "TypeScript": 4981396,
-    "Rust": 4180776,
+    "TypeScript": 5065347,
+    "Rust": 4371939,
     "Java": 1065339,
     "HTML": 922772,
     "Svelte": 869795,
     "C#": 632327,
     "CSS": 533783,
-    "JavaScript": 483061,
+    "JavaScript": 488755,
     "Python": 202263,
     "SCSS": 58566,
     "PowerShell": 53325,
