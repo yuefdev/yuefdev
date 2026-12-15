@@ -1,9 +1,9 @@
 # Open-source contributions
 
 <!-- OSS:START -->
-## Accepted upstream · 2026-12-14
+## Accepted upstream · 2026-12-15
 
-**218 merged PRs across 104 external projects**, out of **240 total public merged PRs** including my own repositories.
+**225 merged PRs across 106 external projects**, out of **247 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,20 +11,20 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,599 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,654 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,825 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,079 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,396 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,362 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,029 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,487 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,911 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,052 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,454 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,295 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 
 ## Latest upstream merges
 
-- **2026-12-12** · [rapidfuzz/RapidFuzz #526](https://github.com/rapidfuzz/RapidFuzz/pull/526) — Document the one-dimensional result of process.cpdist
-- **2026-12-11** · [OHF-Voice/piper1-gpl #416](https://github.com/OHF-Voice/piper1-gpl/pull/416) — Document writing separate WAVs with the Python CLI
-- **2026-12-11** · [OHF-Voice/piper1-gpl #413](https://github.com/OHF-Voice/piper1-gpl/pull/413) — Test Lithuanian phonemisation in training data preparation
-- **2026-12-10** · [pterm/pterm #828](https://github.com/pterm/pterm/pull/828) — fix: preserve slog attributes across chained With calls
-- **2026-12-07** · [adbar/trafilatura #1202](https://github.com/adbar/trafilatura/pull/1202) — fix(xml): strip XML-illegal control characters during entity decoding
+- **2026-12-15** · [duke-git/lancet #458](https://github.com/duke-git/lancet/pull/458) — fix(package): \[datetime\] keep boundaries in the same repeated hour
+- **2026-12-15** · [newoxanamerym/GoVex #234](https://github.com/newoxanamerym/GoVex/pull/234) — fix(lsp): close tracked shadows and answer malformed position requests
+- **2026-12-15** · [newoxanamerym/GoVex #233](https://github.com/newoxanamerym/GoVex/pull/233) — fix(router): skip layouts when the page rejects route parameters
+- **2026-12-15** · [newoxanamerym/GoVex #232](https://github.com/newoxanamerym/GoVex/pull/232) — fix(router): only mark internal route paths as active
+- **2026-12-15** · [HappyFox001/CleanJepa #225](https://github.com/HappyFox001/CleanJepa/pull/225) — feat(eval): benchmark two-level H-JEPA training and SVReg pretraining
 <!-- OSS:END -->
 
 ## Automatic updates and verification

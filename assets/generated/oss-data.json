@@ -1,15 +1,15 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 240,
-  "upstream_merged": 218,
-  "upstream_repositories": 104,
+  "total_merged": 247,
+  "upstream_merged": 225,
+  "upstream_repositories": 106,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 322599,
+      "stars": 323029,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122654,
+      "stars": 121487,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 89825,
+      "stars": 89911,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65079,
+      "stars": 65052,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61396,
+      "stars": 61454,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47362,
+      "stars": 47295,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43499,
+      "stars": 43508,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 29000,
+      "stars": 28999,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24509,
+      "stars": 24514,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24190,
+      "stars": 24196,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21615,
+      "stars": 21548,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19550,
+      "stars": 19548,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16616,
+      "stars": 16627,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16516,
+      "stars": 16458,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16448,
+      "stars": 16455,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14098,
+      "stars": 14106,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13841,
+      "stars": 13843,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13473,
+      "stars": 13476,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12473,
+      "stars": 12476,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "go-resty/resty",
       "url": "https://github.com/go-resty/resty",
-      "stars": 11832,
+      "stars": 11833,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10060,
+      "stars": 10063,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7340,
+      "stars": 7342,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -387,7 +387,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6630,
+      "stars": 6634,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "pterm/pterm",
       "url": "https://github.com/pterm/pterm",
-      "stars": 5573,
+      "stars": 5572,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -445,19 +445,19 @@
       "url": "https://github.com/duke-git/lancet",
       "stars": 5304,
       "language": "Go",
-      "merged": 45,
+      "merged": 46,
       "latest": {
         "repository": "duke-git/lancet",
-        "number": 364,
-        "title": "fix(mathutil): compute permutations without factorial division",
-        "url": "https://github.com/duke-git/lancet/pull/364",
-        "merged_at": "2026-10-24T14:50:04Z"
+        "number": 458,
+        "title": "fix(package): [datetime] keep boundaries in the same repeated hour",
+        "url": "https://github.com/duke-git/lancet/pull/458",
+        "merged_at": "2026-12-15T06:38:40Z"
       }
     },
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5228,
+      "stars": 5227,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -485,7 +485,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4879,
+      "stars": 4889,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -513,7 +513,7 @@
     {
       "name": "rapidfuzz/RapidFuzz",
       "url": "https://github.com/rapidfuzz/RapidFuzz",
-      "stars": 4246,
+      "stars": 4248,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4077,
+      "stars": 4078,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3990,
+      "stars": 3989,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -569,7 +569,7 @@
     {
       "name": "itchyny/gojq",
       "url": "https://github.com/itchyny/gojq",
-      "stars": 3826,
+      "stars": 3827,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -681,7 +681,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2697,
+      "stars": 2699,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -723,7 +723,7 @@
     {
       "name": "gocarina/gocsv",
       "url": "https://github.com/gocarina/gocsv",
-      "stars": 2203,
+      "stars": 2202,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1073,7 +1073,7 @@
     {
       "name": "bmatcuk/doublestar",
       "url": "https://github.com/bmatcuk/doublestar",
-      "stars": 732,
+      "stars": 733,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1129,7 +1129,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 575,
+      "stars": 577,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1155,9 +1155,23 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 510,
+      "language": "Python",
+      "merged": 3,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 225,
+        "title": "feat(eval): benchmark two-level H-JEPA training and SVReg pretraining",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/225",
+        "merged_at": "2026-12-15T03:50:06Z"
+      }
+    },
+    {
       "name": "ndycode/oc-codex-multi-auth",
       "url": "https://github.com/ndycode/oc-codex-multi-auth",
-      "stars": 214,
+      "stars": 215,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1185,7 +1199,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 135,
+      "stars": 136,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1306,6 +1320,20 @@
         "title": "fix(ltk_anim): error on malformed input",
         "url": "https://github.com/LeagueToolkit/league-toolkit/pull/236",
         "merged_at": "2026-09-13T22:46:46Z"
+      }
+    },
+    {
+      "name": "newoxanamerym/GoVex",
+      "url": "https://github.com/newoxanamerym/GoVex",
+      "stars": 12,
+      "language": "Go",
+      "merged": 3,
+      "latest": {
+        "repository": "newoxanamerym/GoVex",
+        "number": 234,
+        "title": "fix(lsp): close tracked shadows and answer malformed position requests",
+        "url": "https://github.com/newoxanamerym/GoVex/pull/234",
+        "merged_at": "2026-12-15T06:38:22Z"
       }
     },
     {
@@ -1464,6 +1492,55 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "duke-git/lancet",
+      "number": 458,
+      "title": "fix(package): [datetime] keep boundaries in the same repeated hour",
+      "url": "https://github.com/duke-git/lancet/pull/458",
+      "merged_at": "2026-12-15T06:38:40Z"
+    },
+    {
+      "repository": "newoxanamerym/GoVex",
+      "number": 234,
+      "title": "fix(lsp): close tracked shadows and answer malformed position requests",
+      "url": "https://github.com/newoxanamerym/GoVex/pull/234",
+      "merged_at": "2026-12-15T06:38:22Z"
+    },
+    {
+      "repository": "newoxanamerym/GoVex",
+      "number": 233,
+      "title": "fix(router): skip layouts when the page rejects route parameters",
+      "url": "https://github.com/newoxanamerym/GoVex/pull/233",
+      "merged_at": "2026-12-15T06:38:17Z"
+    },
+    {
+      "repository": "newoxanamerym/GoVex",
+      "number": 232,
+      "title": "fix(router): only mark internal route paths as active",
+      "url": "https://github.com/newoxanamerym/GoVex/pull/232",
+      "merged_at": "2026-12-15T06:38:13Z"
+    },
+    {
+      "repository": "HappyFox001/CleanJepa",
+      "number": 225,
+      "title": "feat(eval): benchmark two-level H-JEPA training and SVReg pretraining",
+      "url": "https://github.com/HappyFox001/CleanJepa/pull/225",
+      "merged_at": "2026-12-15T03:50:06Z"
+    },
+    {
+      "repository": "HappyFox001/CleanJepa",
+      "number": 224,
+      "title": "feat(recipes): support VISReg and SVReg in H-JEPA",
+      "url": "https://github.com/HappyFox001/CleanJepa/pull/224",
+      "merged_at": "2026-12-15T03:49:57Z"
+    },
+    {
+      "repository": "HappyFox001/CleanJepa",
+      "number": 223,
+      "title": "feat(eval): show task uncertainty in single-run summaries",
+      "url": "https://github.com/HappyFox001/CleanJepa/pull/223",
+      "merged_at": "2026-12-15T03:33:24Z"
+    },
     {
       "repository": "rapidfuzz/RapidFuzz",
       "number": 526,
