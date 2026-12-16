@@ -1,9 +1,9 @@
 # Open-source contributions
 
 <!-- OSS:START -->
-## Accepted upstream · 2026-12-15
+## Accepted upstream · 2026-12-16
 
-**225 merged PRs across 106 external projects**, out of **247 total public merged PRs** including my own repositories.
+**235 merged PRs across 110 external projects**, out of **257 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,20 +11,20 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,029 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,487 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,911 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,052 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,454 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,295 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,495 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,533 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 90,011 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,095 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,483 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,298 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 
 ## Latest upstream merges
 
-- **2026-12-15** · [duke-git/lancet #458](https://github.com/duke-git/lancet/pull/458) — fix(package): \[datetime\] keep boundaries in the same repeated hour
-- **2026-12-15** · [newoxanamerym/GoVex #234](https://github.com/newoxanamerym/GoVex/pull/234) — fix(lsp): close tracked shadows and answer malformed position requests
-- **2026-12-15** · [newoxanamerym/GoVex #233](https://github.com/newoxanamerym/GoVex/pull/233) — fix(router): skip layouts when the page rejects route parameters
-- **2026-12-15** · [newoxanamerym/GoVex #232](https://github.com/newoxanamerym/GoVex/pull/232) — fix(router): only mark internal route paths as active
-- **2026-12-15** · [HappyFox001/CleanJepa #225](https://github.com/HappyFox001/CleanJepa/pull/225) — feat(eval): benchmark two-level H-JEPA training and SVReg pretraining
+- **2026-12-15** · [go-errors/errors #56](https://github.com/go-errors/errors/pull/56) — Initialize StackFrames once for concurrent readers
+- **2026-12-15** · [neuml/txtai #1877](https://github.com/neuml/txtai/pull/1877) — Handle NumPy arrays when building Tabular text
+- **2026-12-15** · [gookit/goutil #362](https://github.com/gookit/goutil/pull/362) — fix(timex): keep the target date across midnight DST gaps
+- **2026-12-15** · [dromara/carbon #429](https://github.com/dromara/carbon/pull/429) — fix(type): clear reused date fields when decoding JSON null
+- **2026-12-15** · [ohler55/ojg #345](https://github.com/ohler55/ojg/pull/345) — jp: walk slice expressions on fixed-length Go arrays
 <!-- OSS:END -->
 
 ## Automatic updates and verification
