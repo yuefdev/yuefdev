@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-16",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 259,
-  "upstream_merged": 235,
+  "total_merged": 260,
+  "upstream_merged": 236,
   "upstream_repositories": 110,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 323534,
+      "stars": 323551,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121536,
+      "stars": 121538,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90015,
+      "stars": 90019,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65099,
+      "stars": 65106,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43516,
+      "stars": 43518,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16645,
+      "stars": 16647,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16462,
+      "stars": 16463,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14084,
+      "stars": 14085,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12482,
+      "stars": 12483,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -527,7 +527,7 @@
     {
       "name": "rapidfuzz/RapidFuzz",
       "url": "https://github.com/rapidfuzz/RapidFuzz",
-      "stars": 4248,
+      "stars": 4246,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4078,
+      "stars": 4079,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -991,13 +991,13 @@
       "url": "https://github.com/ohler55/ojg",
       "stars": 957,
       "language": "Go",
-      "merged": 5,
+      "merged": 6,
       "latest": {
         "repository": "ohler55/ojg",
-        "number": 345,
-        "title": "jp: walk slice expressions on fixed-length Go arrays",
-        "url": "https://github.com/ohler55/ojg/pull/345",
-        "merged_at": "2026-12-15T14:10:16Z"
+        "number": 344,
+        "title": "jp: avoid copying the growing result for every reflected slice match",
+        "url": "https://github.com/ohler55/ojg/pull/344",
+        "merged_at": "2026-12-16T02:21:26Z"
       }
     },
     {
@@ -1155,6 +1155,20 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 634,
+      "language": "Python",
+      "merged": 3,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 225,
+        "title": "feat(eval): benchmark two-level H-JEPA training and SVReg pretraining",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/225",
+        "merged_at": "2026-12-15T03:50:06Z"
+      }
+    },
+    {
       "name": "wI2L/jsondiff",
       "url": "https://github.com/wI2L/jsondiff",
       "stars": 632,
@@ -1166,20 +1180,6 @@
         "title": "Preserve ignored descendants during rationalisation",
         "url": "https://github.com/wI2L/jsondiff/pull/57",
         "merged_at": "2026-11-23T13:40:49Z"
-      }
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 629,
-      "language": "Python",
-      "merged": 3,
-      "latest": {
-        "repository": "HappyFox001/CleanJepa",
-        "number": 225,
-        "title": "feat(eval): benchmark two-level H-JEPA training and SVReg pretraining",
-        "url": "https://github.com/HappyFox001/CleanJepa/pull/225",
-        "merged_at": "2026-12-15T03:50:06Z"
       }
     },
     {
@@ -1548,6 +1548,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "ohler55/ojg",
+      "number": 344,
+      "title": "jp: avoid copying the growing result for every reflected slice match",
+      "url": "https://github.com/ohler55/ojg/pull/344",
+      "merged_at": "2026-12-16T02:21:26Z"
+    },
     {
       "repository": "yuefdev/ssd-sentinel",
       "number": 33,
