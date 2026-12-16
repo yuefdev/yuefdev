@@ -1,8 +1,16 @@
-## Yusuf Efe
+### Selected work
 
-I’m a self-taught developer in Istanbul. Most nights I’m still coding at home when the date changes.
+[**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel) monitors drive health and recovers files on Windows and Linux. Alerts for sudden spikes in disk writes went from [feature request](https://github.com/yuefdev/ssd-sentinel/issues/31) to [Windows release](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0) in 17 hours.
 
-I once fixed a Go bug where [`Tomorrow()` returned today](https://github.com/gookit/goutil/pull/362). Santiago’s clocks had skipped midnight.
+- [**YuROM Ultra**](https://github.com/yuefdev/YuROM-Ultra) brings Android 17 to the Exynos Galaxy S10 series.
+- [**AgentLCD**](https://github.com/yuefdev/agent-lcd) shows coding agent activity on a CPU cooler’s LCD.
+- [**Polyvorn**](https://polyvorn.com/en/) lets you inspect 3D models and pack PBR textures in the browser.
+- [**Riftroam**](https://riftroam.com/en/) previews League of Legends skins in 3D and analyzes matches.
+- [**AutoTranslation**](https://github.com/yuefdev/minecraft-ai-translator) translates Minecraft mods and quests as you play.
+
+### When `Tomorrow()` returned today
+
+When clocks in Santiago skipped midnight, adding one day to 00:30 landed on the same date. [My fix in Go ↗](https://github.com/gookit/goutil/pull/362)
 
 ```diff
   Santiago     2026-09-05 00:30
@@ -10,13 +18,7 @@ I once fixed a Go bug where [`Tomorrow()` returned today](https://github.com/goo
 + Tomorrow()   2026-09-06 01:30
 ```
 
-I maintain [**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel), a disk health tool for Windows and Linux. A user [asked for alerts when disk writes spike](https://github.com/yuefdev/ssd-sentinel/issues/31). I [built the feature](https://github.com/yuefdev/ssd-sentinel/pull/33) and [released it for Windows](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0) 17 hours later.
-
-I also ported [Android 17 to the Galaxy S10](https://github.com/yuefdev/YuROM-Ultra), put [Codex activity on a CPU cooler](https://github.com/yuefdev/agent-lcd) and made [Minecraft mods playable in Turkish](https://github.com/yuefdev/minecraft-ai-translator).
-
-One day I’d love to meet someone who says, **“Wait, you made that? I use it every day.”**
-
-[Polyvorn](https://polyvorn.com/en/) · [Riftroam](https://riftroam.com/en/) · [Email](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [Türkçe](./README.tr.md)
+[Email](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [Türkçe](./README.tr.md)
 
 <sub>Thanks to [Qoder](https://docs.qoder.com/events/opensource) for a month of Qoder Ultra.</sub><br><sub>Thanks to [OpenAI](https://openai.com/form/codex-for-oss/) for six months of ChatGPT Pro.</sub>
 

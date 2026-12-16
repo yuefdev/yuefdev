@@ -1,8 +1,16 @@
-## Yusuf Efe
+### Projeler
 
-Kod yazmayı kendi kendime öğrendim. İstanbul’da evden çalışıyorum. Çoğu gece gün değişirken hâlâ bilgisayarın başındayım.
+[**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel), Windows ve Linux’ta disk sağlığını izler ve silinen dosyaları kurtarır. Bir kullanıcı diske yazılan veri aniden arttığında [uyarı almak istedi](https://github.com/yuefdev/ssd-sentinel/issues/31). Özelliği 17 saat sonra [Windows için yayımladım](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0).
 
-Santiago’da saatler gece yarısını atlayınca [`Tomorrow()` yarın yerine bugünü döndürüyordu](https://github.com/gookit/goutil/pull/362). Go’da bu hatayı düzelttim.
+- [**YuROM Ultra**](https://github.com/yuefdev/YuROM-Ultra), Android 17’yi Exynos işlemcili Galaxy S10 serisine taşır.
+- [**AgentLCD**](https://github.com/yuefdev/agent-lcd), kod yazan ajanların durumunu işlemci soğutucusunun ekranında gösterir.
+- [**Polyvorn**](https://polyvorn.com/), tarayıcıda 3D modelleri incelemeyi ve PBR dokularını paketlemeyi sağlar.
+- [**Riftroam**](https://riftroam.com/), League of Legends kostümlerini 3D olarak gösterir ve maçları analiz eder.
+- [**AutoTranslation**](https://github.com/yuefdev/minecraft-ai-translator), Minecraft modlarını ve görevlerini oyun sırasında çevirir.
+
+### `Tomorrow()` neden bugünü döndürdü?
+
+Santiago’da saatler 23.59’dan 01.00’e atladı. 00.30’a bir gün ekleyince takvim hâlâ 5 Eylül’ü gösteriyordu. [Go’da yaptığım düzeltme ↗](https://github.com/gookit/goutil/pull/362)
 
 ```diff
   Santiago     2026-09-05 00:30
@@ -10,13 +18,7 @@ Santiago’da saatler gece yarısını atlayınca [`Tomorrow()` yarın yerine bu
 + Tomorrow()   2026-09-06 01:30
 ```
 
-Windows ve Linux’ta disk sağlığını izleyen [**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel)’i geliştiriyorum. Bir kullanıcı diske yazılan veri aniden arttığında [uyarı almak istedi](https://github.com/yuefdev/ssd-sentinel/issues/31). Özelliği [ekledim](https://github.com/yuefdev/ssd-sentinel/pull/33) ve 17 saat sonra Windows için [yayımladım](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0).
-
-[Android 17’yi Galaxy S10’a taşıdım](https://github.com/yuefdev/YuROM-Ultra). Codex’i [işlemci soğutucumun ekranından](https://github.com/yuefdev/agent-lcd) takip ediyorum. Bir de [Minecraft modlarını oynarken Türkçeye çeviren](https://github.com/yuefdev/minecraft-ai-translator) bir araç yazdım.
-
-Bir gün biri bana **“Bunu sen mi yaptın? Ben her gün kullanıyorum.”** desin istiyorum.
-
-[Polyvorn](https://polyvorn.com/) · [Riftroam](https://riftroam.com/) · [E-posta](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [English](./README.md)
+[E-posta](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [English](./README.md)
 
 <sub>Bir aylık Qoder Ultra üyeliği için [Qoder](https://docs.qoder.com/events/opensource)’a teşekkür ederim.</sub><br><sub>Altı aylık ChatGPT Pro üyeliği için [OpenAI](https://openai.com/form/codex-for-oss/)’a teşekkür ederim.</sub>
 
