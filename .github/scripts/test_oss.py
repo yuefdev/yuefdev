@@ -69,6 +69,19 @@ class OSSTests(unittest.TestCase):
             self.assertNotIn("private/secret", block)
             self.assertIn("oss-dark-mobile.svg?v=revision", block)
 
+    def test_summary_shows_only_external_merges_after_refresh(self):
+        for language, label in [
+            ("en", "3 merged PRs across 2 external projects"),
+            ("tr", "2 farklı projede kabul edilen 3 PR"),
+        ]:
+            with self.subTest(language=language):
+                block = readme_block(self.data, "revision", language)
+                self.assertTrue(block.startswith(f"<summary>{label}</summary>"))
+                original = "<details>\n<!-- OSS:START -->\nold\n<!-- OSS:END -->\n</details>"
+                updated = replace_block(original, block)
+                self.assertEqual(replace_block(updated, block), updated)
+                self.assertEqual(updated.count("<summary>"), 1)
+
     def test_only_marked_readme_content_is_replaced(self):
         original = "Keep my intro\n<!-- OSS:START -->\nold\n<!-- OSS:END -->\nKeep my projects\n"
         self.assertEqual(replace_block(original, "new"), original.replace("\nold\n", "\nnew\n"))

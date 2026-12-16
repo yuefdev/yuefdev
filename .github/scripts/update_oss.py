@@ -148,7 +148,17 @@ def markdown(value):
 
 def readme_block(data, revision, language):
     base = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/generated/oss"
-    alt = f'{data["upstream_merged"]} merged upstream PRs across {data["upstream_repositories"]} external projects; {data["total_merged"]} total public merged PRs.'
+    projects, merges = data["upstream_repositories"], data["upstream_merged"]
+    if language == "tr":
+        summary = f"{projects} farklı projede kabul edilen {merges} PR"
+        alt = f"{summary}. Kendi depolarımla birlikte toplam {data['total_merged']} PR."
+        note = "Sayılar herkese açık PR’ları kapsar. Başlıktaki sayılara kendi depolarım dahil değildir."
+        details = "Katkılarım ve kaynakları"
+    else:
+        summary = f"{merges} merged PRs across {projects} external projects"
+        alt = f"{summary}. {data['total_merged']} public PRs merged including my own repositories."
+        note = "Counts cover public PRs. The upstream count excludes my own repositories."
+        details = "View contributions and sources"
     picture = f'''<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{base}-dark-mobile.svg?v={revision}">
   <source media="(max-width: 600px)" srcset="{base}-light-mobile.svg?v={revision}">
@@ -156,13 +166,7 @@ def readme_block(data, revision, language):
   <img src="{base}-light.svg?v={revision}" alt="{alt}" width="1200">
 </picture>'''
     links = " · ".join(f'[{r["name"]}]({r["latest"]["url"]})' for r in data["repositories"][:6])
-    if language == "tr":
-        note = "GitHub Actions ile saatte bir yenilenir. Upstream sayıları bana ait depoları içermez; tüm zamanların herkese açık, birleştirilmiş PR'ları sayılır."
-        details = "Katkılar, son birleştirmeler ve veri kaynağı"
-    else:
-        note = "Refreshed hourly by GitHub Actions. Upstream excludes my own repositories; counts cover all-time public merged PRs."
-        details = "Accepted changes, latest merges and verification"
-    return f'{picture}\n\n{links}\n\n<sub>{note}</sub>\n\n[{details}](./OPEN_SOURCE.md)'
+    return f'<summary>{summary}</summary>\n\n{picture}\n\n{links}\n\n<sub>{note}</sub>\n\n[{details}](./OPEN_SOURCE.md)'
 
 
 def details_block(data):

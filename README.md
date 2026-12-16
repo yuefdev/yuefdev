@@ -1,122 +1,48 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="./assets/hero-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" alt="Yusuf Efe — AI & Full-Stack Developer. Ideas to interfaces to shipped software." width="1200">
-</picture>
+## Yusuf Efe
 
-<p align="center">
-  <a href="mailto:ergyusuf34@gmail.com"><b>Email me ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/yuefdev?tab=repositories"><b>Explore my code ↗</b></a> &nbsp; · &nbsp;
-  <a href="./README.tr.md">Türkçe</a>
-</p>
+I’m a self-taught developer in Istanbul. Most nights I’m still coding at home when the date changes.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yuefdev&style=flat-square&color=78a94f&label=PROFILE+VIEWS" alt="Profile views">
-  <a href="https://github.com/yuefdev?tab=followers"><img src="https://img.shields.io/github/followers/yuefdev?style=flat-square&color=78a94f&label=FOLLOWERS" alt="GitHub followers"></a>
-  <a href="https://github.com/yuefdev?tab=repositories"><img src="https://img.shields.io/github/stars/yuefdev?affiliations=OWNER&style=flat-square&color=78a94f&label=STARS" alt="GitHub stars"></a>
-</p>
+I once fixed a Go bug where [`Tomorrow()` returned today](https://github.com/gookit/goutil/pull/362). Santiago’s clocks had skipped midnight.
 
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ss2ow47bcuyrymoaneq44tipcy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=10151c&interchange=false&bar_color=c5f277&bar_color_cover=false" alt="Yusuf's recently played Spotify track" width="430">
-  </a>
-</p>
+```diff
+  Santiago     2026-09-05 00:30
+- Tomorrow()   2026-09-05 23:30
++ Tomorrow()   2026-09-06 01:30
+```
 
-### I build the interface — and the systems behind it.
+I maintain [**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel), a disk health tool for Windows and Linux. A user [asked for alerts when disk writes spike](https://github.com/yuefdev/ssd-sentinel/issues/31). I [built the feature](https://github.com/yuefdev/ssd-sentinel/pull/33) and [released it for Windows](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0) 17 hours later.
 
-I'm **Yusuf**, a developer based in **Istanbul, Türkiye**, focused on **AI tooling, full-stack applications and desktop software**. I turn practical problems into connected products: the interface people use, the API behind it, and the automation that keeps it moving.
+I also ported [Android 17 to the Galaxy S10](https://github.com/yuefdev/YuROM-Ultra), put [Codex activity on a CPU cooler](https://github.com/yuefdev/agent-lcd) and made [Minecraft mods playable in Turkish](https://github.com/yuefdev/minecraft-ai-translator).
 
-My background in **automation, e-commerce and technical service** shapes how I build: understand the workflow, make it easier to use, and pay attention to the details that matter after launch.
+One day I’d love to meet someone who says, **“Wait, you made that? I use it every day.”**
 
-**Interested in:** AI application development · full-stack engineering · desktop products.
+[Polyvorn](https://polyvorn.com/en/) · [Riftroam](https://riftroam.com/en/) · [Email](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [Türkçe](./README.tr.md)
 
-## Open-source contributions
+<sub>Thanks to [Qoder](https://docs.qoder.com/events/opensource) for a month of Qoder Ultra.</sub><br><sub>Thanks to [OpenAI](https://openai.com/form/codex-for-oss/) for six months of ChatGPT Pro.</sub>
 
-I maintain [SSD Sentinel](https://github.com/yuefdev/ssd-sentinel), a Windows and Linux disk health tool. [Report a problem](https://github.com/yuefdev/ssd-sentinel/issues/new/choose) or [try a fix with recorded disk data](https://github.com/yuefdev/ssd-sentinel/blob/main/CONTRIBUTING.md).
-
-- [CleanJepa](https://github.com/HappyFox001/CleanJepa/pull/224) — Added VISReg and SVReg to hierarchical training and tested that a resumed CPU run produced identical weights.
-- [Carbon](https://github.com/dromara/carbon/pull/429) — Fixed a JSON decoding bug where a reused date field could carry a previous record’s error into a null value.
-- [GoVex](https://github.com/newoxanamerym/GoVex/pull/234) — Fixed unanswered editor requests and cleaned up the language server’s temporary documents when a file closes.
-
+<details>
 <!-- OSS:START -->
+<summary>235 merged PRs across 110 external projects</summary>
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=d07472b2086b">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light-mobile.svg?v=d07472b2086b">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark.svg?v=d07472b2086b">
-  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light.svg?v=d07472b2086b" alt="235 merged upstream PRs across 110 external projects; 257 total public merged PRs." width="1200">
+  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light.svg?v=d07472b2086b" alt="235 merged PRs across 110 external projects. 257 public PRs merged including my own repositories." width="1200">
 </picture>
 
 [affaan-m/ECC](https://github.com/affaan-m/ECC/pull/3115) · [rust-lang/rust](https://github.com/rust-lang/rust/pull/162722) · [rtk-ai/rtk](https://github.com/rtk-ai/rtk/pull/4047) · [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/41677) · [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust/pull/3166) · [jgm/pandoc](https://github.com/jgm/pandoc/pull/11873)
 
-<sub>Refreshed hourly by GitHub Actions. Upstream excludes my own repositories; counts cover all-time public merged PRs.</sub>
+<sub>Counts cover public PRs. The upstream count excludes my own repositories.</sub>
 
-[Accepted changes, latest merges and verification](./OPEN_SOURCE.md)
+[View contributions and sources](./OPEN_SOURCE.md)
 <!-- OSS:END -->
 
-## Selected work
+Some fixes I’ve worked on outside my own projects
 
-Four projects, with a different engineering problem behind each one.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/yuefdev/riftroam-releases/releases"><img src="./assets/project-riftroam.svg" alt="Riftroam — desktop software and release engineering" width="580"></a>
-<h3>01 / Riftroam</h3>
-<p><b>A desktop companion for League of Legends.</b></p>
-<p>Connects the client experience with customization workflows and in-app updates. My work spans the desktop interface, Rust integration and release delivery.</p>
-<p><code>Tauri</code> <code>Svelte</code> <code>Rust</code></p>
-<p><a href="https://github.com/yuefdev/riftroam-releases/releases"><b>Explore releases ↗</b></a><br><sub>Public releases; application source is not published here.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/yuefdev/DerdiniSeveyim"><img src="./assets/project-derdini.svg" alt="DerdiniSeveyim — mobile, web and real-time messaging" width="580"></a>
-<h3>02 / DerdiniSeveyim</h3>
-<p><b>A social support and matching application.</b></p>
-<p>A TypeScript monorepo bringing together an Expo mobile app, Next.js website and admin panel, and a NestJS API with authentication and real-time messaging.</p>
-<p><code>React Native</code> <code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code></p>
-<p><a href="https://github.com/yuefdev/DerdiniSeveyim"><b>Explore the code ↗</b></a> · <a href="https://github.com/yuefdev/DerdiniSeveyim/tree/master/server">API</a><br><sub>Public source for portfolio review.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/yuefdev/unlostfpsarttirma"><img src="./assets/project-fps.svg" alt="Windows FPS Utility — desktop settings automation" width="580"></a>
-<h3>03 / Windows FPS Utility</h3>
-<p><b>System settings, with less manual work.</b></p>
-<p>A portable WPF application that brings Windows power, visual-effect and gaming settings into one interface, with documented steps for reverting changes.</p>
-<p><code>C#</code> <code>.NET</code> <code>WPF</code></p>
-<p><a href="https://github.com/yuefdev/unlostfpsarttirma"><b>Explore the code ↗</b></a><br><sub>Repository: unlostfpsarttirma.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/yuefdev/HarborRestaurant"><img src="./assets/project-harbor.svg" alt="Harborlights — reservations and administration" width="580"></a>
-<h3>04 / Harborlights</h3>
-<p><b>From a static template to a working backend.</b></p>
-<p>An educational hospitality project: I extended an existing HTML template into an ASP.NET Core MVC application with reservations, content management and an admin panel.</p>
-<p><code>C#</code> <code>ASP.NET Core</code> <code>Entity Framework</code></p>
-<p><a href="https://github.com/yuefdev/HarborRestaurant"><b>Explore the code ↗</b></a><br><sub>Repository: HarborRestaurant.</sub></p>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Also exploring: AI developer tooling</b></summary>
-
-**[YuefIDE](https://github.com/yuefdev/yuefide)** is my AI development-environment project, focused on prompt building and code assistance. Its public repository currently contains the project overview.
-
-</details>
-
-## What I work with
-
-| Area | Technologies I use |
-| :--- | :--- |
-| **Interfaces** | TypeScript, React, Next.js, Svelte, Tailwind CSS |
-| **Mobile & desktop** | React Native / Expo, Tauri, Rust, C# / WPF |
-| **APIs & data** | Node.js, NestJS, ASP.NET Core, PostgreSQL, Prisma, Redis |
-| **AI & delivery** | Python, OpenAI API, LangChain, Docker, GitHub Actions |
-
-I care about **clear interfaces, maintainable architecture and performance**. I like working across product boundaries: connecting a mobile screen to its API, a desktop action to its native integration, or a release to its update flow.
-
-## GitHub, in context
+- [CleanJepa](https://github.com/HappyFox001/CleanJepa/pull/224) · Added two training regularizers and checked that resuming a CPU run produced identical weights.
+- [Carbon](https://github.com/dromara/carbon/pull/429) · Stopped a JSON date field from carrying an old error into the next record.
+- [GoVex](https://github.com/newoxanamerym/GoVex/pull/234) · Fixed unanswered editor requests and cleaned up temporary documents when a file closes.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/github-dark-mobile.svg?v=70be311">
@@ -125,21 +51,12 @@ I care about **clear interfaces, maintainable architecture and performance**. I 
   <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/github-light.svg?v=70be311" alt="GitHub public calendar activity for the last six calendar months, and language byte shares across owned public repositories." width="1200">
 </picture>
 
-<sub>Generated from public GitHub data; the collection date is shown in the chart. Contributions reflect the publicly visible calendar and the current month is partial. Language shares measure code bytes across owned public repositories, excluding forks — not proficiency or time spent.</sub>
+[Public data](./assets/generated/github-data.json) · [GitHub Actions](./.github/workflows/profile-charts.yml)
 
-<details>
-<summary>Data sources and scope</summary>
-
-The activity chart uses the [public GitHub calendar](https://github.com/yuefdev?tab=overview). It may include anonymized private contribution counts if profile settings expose them. The language chart uses the [GitHub repository languages API](https://docs.github.com/en/rest/repos/repos#list-repository-languages); libraries or generated files counted by GitHub can affect the result. Private application source is not represented in that chart.
-
-[View the data](./assets/generated/github-data.json) · [Update workflow](./.github/workflows/profile-charts.yml)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yuefdev&style=flat-square&color=78a94f&label=PROFILE+VIEWS" alt="Profile views">
+  <a href="https://github.com/yuefdev?tab=followers"><img src="https://img.shields.io/github/followers/yuefdev?style=flat-square&color=78a94f&label=FOLLOWERS" alt="GitHub followers"></a>
+  <a href="https://github.com/yuefdev?tab=repositories"><img src="https://img.shields.io/github/stars/yuefdev?affiliations=OWNER&style=flat-square&color=78a94f&label=STARS" alt="GitHub stars"></a>
+</p>
 
 </details>
-
-## Let's build something useful.
-
-For **engineering opportunities or project collaborations**, tell me what you're building and where I can help.
-
-**[ergyusuf34@gmail.com](mailto:ergyusuf34@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/)**
-
-<p align="right"><sub>Yusuf Efe / <a href="https://github.com/yuefdev">@yuefdev</a></sub></p>
