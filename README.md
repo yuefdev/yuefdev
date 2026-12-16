@@ -34,6 +34,12 @@ My background in **automation, e-commerce and technical service** shapes how I b
 
 ## Open-source contributions
 
+I maintain [SSD Sentinel](https://github.com/yuefdev/ssd-sentinel), a Windows and Linux disk health tool. [Report a problem](https://github.com/yuefdev/ssd-sentinel/issues/new/choose) or [try a fix with recorded disk data](https://github.com/yuefdev/ssd-sentinel/blob/main/CONTRIBUTING.md).
+
+- [CleanJepa](https://github.com/HappyFox001/CleanJepa/pull/224) — Added VISReg and SVReg to hierarchical training and tested that a resumed CPU run produced identical weights.
+- [Carbon](https://github.com/dromara/carbon/pull/429) — Fixed a JSON decoding bug where a reused date field could carry a previous record’s error into a null value.
+- [GoVex](https://github.com/newoxanamerym/GoVex/pull/234) — Fixed unanswered editor requests and cleaned up the language server’s temporary documents when a file closes.
+
 <!-- OSS:START -->
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=f5a30996504d">

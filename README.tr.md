@@ -29,6 +29,12 @@
 
 ## Açık kaynak katkılarım
 
+Windows ve Linux için disk sağlığı aracı [SSD Sentinel](https://github.com/yuefdev/ssd-sentinel)’i geliştiriyorum. [Sorun bildirebilir](https://github.com/yuefdev/ssd-sentinel/issues/new/choose) veya [kayıtlı disk verileriyle bir düzeltmeyi deneyebilirsin](https://github.com/yuefdev/ssd-sentinel/blob/main/CONTRIBUTING.md).
+
+- [CleanJepa](https://github.com/HappyFox001/CleanJepa/pull/224) — Hiyerarşik eğitime VISReg ve SVReg desteği ekledim. CPU’da yarıda kesilip sürdürülen eğitimin aynı ağırlıkları ürettiğini test ettim.
+- [Carbon](https://github.com/dromara/carbon/pull/429) — JSON okurken önceki kaydın tarih hatasının yeni kayıttaki boş alana taşınmasını düzelttim.
+- [GoVex](https://github.com/newoxanamerym/GoVex/pull/234) — Editörde yanıtsız kalan istekleri düzelttim. Dosya kapandığında dil sunucusunun tuttuğu geçici belgelerin temizlenmesini sağladım.
+
 <!-- OSS:START -->
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=f5a30996504d">
