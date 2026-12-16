@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 323788,
+      "stars": 323924,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121565,
+      "stars": 121586,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90085,
+      "stars": 90114,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65145,
+      "stars": 65157,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61515,
+      "stars": 61531,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47305,
+      "stars": 47307,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43526,
+      "stars": 43525,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28996,
+      "stars": 28994,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24522,
+      "stars": 24524,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24201,
+      "stars": 24205,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22305,
+      "stars": 22306,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20250,
+      "stars": 20249,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16661,
+      "stars": 16668,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -214,6 +214,20 @@
         "title": "rust: derive Serialize and Deserialize for OfflineW2vBertCtcModelConfig",
         "url": "https://github.com/k2-fsa/sherpa-onnx/pull/4382",
         "merged_at": "2026-12-04T07:25:34Z"
+      }
+    },
+    {
+      "name": "tracel-ai/burn",
+      "url": "https://github.com/tracel-ai/burn",
+      "stars": 16470,
+      "language": "Rust",
+      "merged": 4,
+      "latest": {
+        "repository": "tracel-ai/burn",
+        "number": 5662,
+        "title": "fix(flex): propagate NaN through max pooling",
+        "url": "https://github.com/tracel-ai/burn/pull/5662",
+        "merged_at": "2026-09-15T15:33:33Z"
       }
     },
     {
@@ -231,23 +245,9 @@
       }
     },
     {
-      "name": "tracel-ai/burn",
-      "url": "https://github.com/tracel-ai/burn",
-      "stars": 16466,
-      "language": "Rust",
-      "merged": 4,
-      "latest": {
-        "repository": "tracel-ai/burn",
-        "number": 5662,
-        "title": "fix(flex): propagate NaN through max pooling",
-        "url": "https://github.com/tracel-ai/burn/pull/5662",
-        "merged_at": "2026-09-15T15:33:33Z"
-      }
-    },
-    {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 15002,
+      "stars": 15003,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14121,
+      "stars": 14124,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13848,
+      "stars": 13850,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12484,
+      "stars": 12485,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -359,7 +359,7 @@
     {
       "name": "PyGithub/PyGithub",
       "url": "https://github.com/PyGithub/PyGithub",
-      "stars": 7826,
+      "stars": 7825,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -401,7 +401,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6647,
+      "stars": 6650,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "pterm/pterm",
       "url": "https://github.com/pterm/pterm",
-      "stars": 5572,
+      "stars": 5574,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -457,7 +457,7 @@
     {
       "name": "duke-git/lancet",
       "url": "https://github.com/duke-git/lancet",
-      "stars": 5304,
+      "stars": 5305,
       "language": "Go",
       "merged": 46,
       "latest": {
@@ -499,7 +499,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4897,
+      "stars": 4898,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -625,7 +625,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3160,
+      "stars": 3159,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -1059,7 +1059,7 @@
     {
       "name": "antchfx/htmlquery",
       "url": "https://github.com/antchfx/htmlquery",
-      "stars": 784,
+      "stars": 785,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1141,6 +1141,20 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 655,
+      "language": "Python",
+      "merged": 5,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 255,
+        "title": "test(data): release cache mappings before simulating a missing file",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
+        "merged_at": "2026-12-16T05:02:45Z"
+      }
+    },
+    {
       "name": "smallnest/ringbuffer",
       "url": "https://github.com/smallnest/ringbuffer",
       "stars": 653,
@@ -1152,20 +1166,6 @@
         "title": "Honour write timeouts without closing the buffer",
         "url": "https://github.com/smallnest/ringbuffer/pull/37",
         "merged_at": "2026-10-19T02:35:29Z"
-      }
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 647,
-      "language": "Python",
-      "merged": 5,
-      "latest": {
-        "repository": "HappyFox001/CleanJepa",
-        "number": 255,
-        "title": "test(data): release cache mappings before simulating a missing file",
-        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
-        "merged_at": "2026-12-16T05:02:45Z"
       }
     },
     {
@@ -1255,7 +1255,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 141,
+      "stars": 142,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
