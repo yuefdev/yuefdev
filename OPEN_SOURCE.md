@@ -3,7 +3,7 @@
 <!-- OSS:START -->
 ## Accepted upstream · 2026-12-16
 
-**235 merged PRs across 110 external projects**, out of **257 total public merged PRs** including my own repositories.
+**235 merged PRs across 110 external projects**, out of **259 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,11 +11,11 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,495 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,533 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 90,011 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,095 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,483 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,534 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,536 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 90,015 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,099 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,488 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,298 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 
 ## Latest upstream merges

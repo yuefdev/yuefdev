@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="1284" viewBox="0 0 640 1284" role="img" aria-labelledby="oss-title oss-desc">
 <title id="oss-title">Contributing upstream.</title>
-<desc id="oss-desc">235 accepted upstream PRs across 110 external projects; 257 total public merged PRs including own repositories. Featured: affaan-m/ECC, rust-lang/rust, rtk-ai/rtk, BerriAI/litellm, rust-unofficial/awesome-rust, jgm/pandoc. Updated 2026-12-16.</desc>
+<desc id="oss-desc">235 accepted upstream PRs across 110 external projects; 259 total public merged PRs including own repositories. Featured: affaan-m/ECC, rust-lang/rust, rtk-ai/rtk, BerriAI/litellm, rust-unofficial/awesome-rust, jgm/pandoc. Updated 2026-12-16.</desc>
 <rect width="640" height="1284" rx="24" fill="#10151c"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="36" y="49" font-size="14" fill="#c5f277" font-weight="700" letter-spacing="1.6">ENGINEERING IN THE OPEN</text>
@@ -14,7 +14,7 @@
 <text x="248.67" y="233" font-size="42" fill="#f2f5f0" font-weight="700" >110</text>
 <text x="248.67" y="264" font-size="14" fill="#a2adba" font-weight="400" >External projects</text>
 <rect x="425.34" y="184" width="178.67" height="106" rx="14" fill="#151c25" stroke="#2a3542"/>
-<text x="443.34" y="233" font-size="42" fill="#f2f5f0" font-weight="700" >257</text>
+<text x="443.34" y="233" font-size="42" fill="#f2f5f0" font-weight="700" >259</text>
 <text x="443.34" y="264" font-size="14" fill="#a2adba" font-weight="400" >Total merged PRs</text>
 <text x="36" y="341" font-size="13" fill="#a2adba" font-weight="600" letter-spacing="1">FEATURED PROJECTS / BY GITHUB STARS</text>
 <rect x="36" y="366" width="568" height="128" rx="14" fill="#151c25" stroke="#2a3542"/>
