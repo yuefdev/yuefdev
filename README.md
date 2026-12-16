@@ -20,7 +20,7 @@ When clocks in Santiago skipped midnight, adding one day to 00:30 landed on the 
 
 [Email](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [Türkçe](./README.tr.md)
 
-<sub>Thanks to [Qoder](https://docs.qoder.com/events/opensource) for recognizing [my contributions to duke-git/lancet](https://github.com/duke-git/lancet/pulls?q=is%3Apr+is%3Amerged+author%3Ayuefdev) with a month of Qoder Ultra.</sub><br><sub>Thanks to [OpenAI](https://openai.com/form/codex-for-oss/) for six months of ChatGPT Pro.</sub>
+<sub>Thanks to [Qoder](https://docs.qoder.com/events/opensource) for a month of Qoder Ultra.</sub><br><sub>Thanks to [OpenAI](https://openai.com/form/codex-for-oss/) for six months of ChatGPT Pro.</sub>
 
 <details>
 <!-- OSS:START -->

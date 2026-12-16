@@ -20,7 +20,7 @@ Santiago’da saatler 23.59’dan 01.00’e atladı. 00.30’a bir gün ekleyinc
 
 [E-posta](mailto:ergyusuf34@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusuf-efe-ergino%C4%9Flu-b14512336/) · [English](./README.md)
 
-<sub>[duke-git/lancet](https://github.com/duke-git/lancet/pulls?q=is%3Apr+is%3Amerged+author%3Ayuefdev) projesine katkılarımı bir aylık Qoder Ultra üyeliğiyle destekleyen [Qoder](https://docs.qoder.com/events/opensource)’a teşekkür ederim.</sub><br><sub>Altı aylık ChatGPT Pro üyeliği için [OpenAI](https://openai.com/form/codex-for-oss/)’a teşekkür ederim.</sub>
+<sub>Bir aylık Qoder Ultra üyeliği için [Qoder](https://docs.qoder.com/events/opensource)’a teşekkür ederim.</sub><br><sub>Altı aylık ChatGPT Pro üyeliği için [OpenAI](https://openai.com/form/codex-for-oss/)’a teşekkür ederim.</sub>
 
 <details>
 <!-- OSS:START -->
