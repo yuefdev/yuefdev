@@ -27,10 +27,10 @@ Santiago’da saatler 23.59’dan 01.00’e atladı. 00.30’a bir gün ekleyinc
 <summary>110 farklı projede kabul edilen 240 PR</summary>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=ca84e0975497">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light-mobile.svg?v=ca84e0975497">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark.svg?v=ca84e0975497">
-  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light.svg?v=ca84e0975497" alt="110 farklı projede kabul edilen 240 PR. Kendi depolarımla birlikte toplam 264 PR." width="1200">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=70725fda5e0e">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light-mobile.svg?v=70725fda5e0e">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark.svg?v=70725fda5e0e">
+  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light.svg?v=70725fda5e0e" alt="110 farklı projede kabul edilen 240 PR. Kendi depolarımla birlikte toplam 264 PR." width="1200">
 </picture>
 
 [affaan-m/ECC](https://github.com/affaan-m/ECC/pull/3115) · [rust-lang/rust](https://github.com/rust-lang/rust/pull/162722) · [rtk-ai/rtk](https://github.com/rtk-ai/rtk/pull/4047) · [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/41677) · [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust/pull/3166) · [jgm/pandoc](https://github.com/jgm/pandoc/pull/11873)
