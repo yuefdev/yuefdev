@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "period_start": "2026-07-01",
   "contribution_source": "https://github.com/yuefdev?tab=overview",
   "contribution_scope": "Counts visible on the public GitHub calendar; current month is partial. These can include anonymized private counts if enabled by the profile owner.",
@@ -8,12 +8,12 @@
     "2026-07": 0,
     "2026-08": 4,
     "2026-09": 173,
-    "2026-10": 508,
+    "2026-10": 506,
     "2026-11": 47,
-    "2026-12": 210
+    "2026-12": 266
   },
-  "total_contributions": 942,
-  "active_days": 61,
+  "total_contributions": 996,
+  "active_days": 62,
   "language_scope": "GitHub language bytes across owned public, non-fork repositories with detected languages. Includes vendored or generated code counted by GitHub. Not a proficiency score.",
   "language_repositories": [
     "yuefdev/agent-lcd",
@@ -38,8 +38,8 @@
     "yuefdev/yuefdev.github.io"
   ],
   "language_bytes": {
-    "TypeScript": 5065693,
-    "Rust": 4404238,
+    "TypeScript": 5074497,
+    "Rust": 4419974,
     "Java": 1065339,
     "HTML": 922772,
     "Svelte": 869795,
@@ -51,7 +51,7 @@
     "PowerShell": 53325,
     "C++": 30635,
     "C": 24101,
-    "Shell": 17257,
+    "Shell": 18773,
     "Kotlin": 3408,
     "Batchfile": 1575,
     "Ruby": 1431,
