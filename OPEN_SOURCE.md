@@ -3,7 +3,7 @@
 <!-- OSS:START -->
 ## Accepted upstream · 2026-12-18
 
-**240 merged PRs across 110 external projects**, out of **264 total public merged PRs** including my own repositories.
+**244 merged PRs across 112 external projects**, out of **269 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,20 +11,20 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 324,382 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,654 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 90,211 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,236 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,581 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 324,461 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,673 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 90,231 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,259 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,608 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,312 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 
 ## Latest upstream merges
 
+- **2026-12-18** · [newoxanamerym/GoVex #301](https://github.com/newoxanamerym/GoVex/pull/301) — fix(lsp): keep prop defaults and grouped imports out of shadow Go
+- **2026-12-18** · [qax-os/excelize #2582](https://github.com/qax-os/excelize/pull/2582) — Ignore namespace declarations when decoding cell attributes
+- **2026-12-18** · [dromara/carbon #435](https://github.com/dromara/carbon/pull/435) — fix(type): handle typed nil time pointers in Scan
+- **2026-12-18** · [air-verse/air #980](https://github.com/air-verse/air/pull/980) — fix: respect duration strings in --build.kill_delay
 - **2026-12-17** · [duke-git/lancet #462](https://github.com/duke-git/lancet/pull/462) — test(package): \[datetime\] fuzz hour boundaries across DST
-- **2026-12-16** · [newoxanamerym/GoVex #261](https://github.com/newoxanamerym/GoVex/pull/261) — perf(flow): keep small notification snapshots on the stack
-- **2026-12-16** · [HappyFox001/CleanJepa #255](https://github.com/HappyFox001/CleanJepa/pull/255) — test(data): release cache mappings before simulating a missing file
-- **2026-12-16** · [HappyFox001/CleanJepa #254](https://github.com/HappyFox001/CleanJepa/pull/254) — fix(bench): interpolate the planning median for even step counts
-- **2026-12-16** · [ohler55/ojg #344](https://github.com/ohler55/ojg/pull/344) — jp: avoid copying the growing result for every reflected slice match
 <!-- OSS:END -->
 
 ## Automatic updates and verification

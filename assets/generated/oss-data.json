@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-18",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 264,
-  "upstream_merged": 240,
-  "upstream_repositories": 110,
+  "total_merged": 269,
+  "upstream_merged": 244,
+  "upstream_repositories": 112,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 324382,
+      "stars": 324461,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121654,
+      "stars": 121673,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90211,
+      "stars": 90231,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65236,
+      "stars": 65259,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61581,
+      "stars": 61608,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43539,
+      "stars": 43544,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24208,
+      "stars": 24210,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -144,6 +144,20 @@
         "title": "cmake: fix CMAKE_EXE_LINKER_FLAGS typo in emscripten flags",
         "url": "https://github.com/Tencent/ncnn/pull/7000",
         "merged_at": "2026-09-16T03:05:26Z"
+      }
+    },
+    {
+      "name": "air-verse/air",
+      "url": "https://github.com/air-verse/air",
+      "stars": 24202,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "air-verse/air",
+        "number": 980,
+        "title": "fix: respect duration strings in --build.kill_delay",
+        "url": "https://github.com/air-verse/air/pull/980",
+        "merged_at": "2026-12-18T01:47:41Z"
       }
     },
     {
@@ -163,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21564,
+      "stars": 21565,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -172,6 +186,20 @@
         "title": "fix(onnx): LogSoftmax without an axis attribute returned softmax",
         "url": "https://github.com/huggingface/candle/pull/3975",
         "merged_at": "2026-09-24T15:13:32Z"
+      }
+    },
+    {
+      "name": "qax-os/excelize",
+      "url": "https://github.com/qax-os/excelize",
+      "stars": 21190,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "qax-os/excelize",
+        "number": 2582,
+        "title": "Ignore namespace declarations when decoding cell attributes",
+        "url": "https://github.com/qax-os/excelize/pull/2582",
+        "merged_at": "2026-12-18T04:20:21Z"
       }
     },
     {
@@ -191,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19549,
+      "stars": 19548,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -205,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16691,
+      "stars": 16696,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -219,7 +247,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16479,
+      "stars": 16481,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -233,7 +261,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16476,
+      "stars": 16478,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -261,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14140,
+      "stars": 14145,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -275,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14089,
+      "stars": 14091,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -303,7 +331,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13481,
+      "stars": 13483,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -317,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12486,
+      "stars": 12487,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -387,7 +415,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7349,
+      "stars": 7350,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -401,7 +429,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6660,
+      "stars": 6664,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -473,13 +501,13 @@
       "url": "https://github.com/dromara/carbon",
       "stars": 5225,
       "language": "Go",
-      "merged": 2,
+      "merged": 3,
       "latest": {
         "repository": "dromara/carbon",
-        "number": 429,
-        "title": "fix(type): clear reused date fields when decoding JSON null",
-        "url": "https://github.com/dromara/carbon/pull/429",
-        "merged_at": "2026-12-15T14:11:34Z"
+        "number": 435,
+        "title": "fix(type): handle typed nil time pointers in Scan",
+        "url": "https://github.com/dromara/carbon/pull/435",
+        "merged_at": "2026-12-18T03:31:02Z"
       }
     },
     {
@@ -499,7 +527,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4903,
+      "stars": 4904,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -527,7 +555,7 @@
     {
       "name": "rapidfuzz/RapidFuzz",
       "url": "https://github.com/rapidfuzz/RapidFuzz",
-      "stars": 4251,
+      "stars": 4253,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -555,7 +583,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4082,
+      "stars": 4083,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -583,7 +611,7 @@
     {
       "name": "itchyny/gojq",
       "url": "https://github.com/itchyny/gojq",
-      "stars": 3827,
+      "stars": 3829,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -695,7 +723,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2701,
+      "stars": 2702,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -779,7 +807,7 @@
     {
       "name": "r1chardj0n3s/parse",
       "url": "https://github.com/r1chardj0n3s/parse",
-      "stars": 1802,
+      "stars": 1803,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -1143,7 +1171,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 675,
+      "stars": 678,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1199,7 +1227,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 579,
+      "stars": 580,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1255,7 +1283,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 144,
+      "stars": 145,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1281,6 +1309,20 @@
       }
     },
     {
+      "name": "wmentor/go-magnetar",
+      "url": "https://github.com/wmentor/go-magnetar",
+      "stars": 32,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "wmentor/go-magnetar",
+        "number": 150,
+        "title": "fix(help): return markdown through command output",
+        "url": "https://github.com/wmentor/go-magnetar/pull/150",
+        "merged_at": "2026-10-18T06:27:49Z"
+      }
+    },
+    {
       "name": "gianfrancodemarco/resume-builder",
       "url": "https://github.com/gianfrancodemarco/resume-builder",
       "stars": 31,
@@ -1292,20 +1334,6 @@
         "title": "fix: remember preview zoom and Fit mode",
         "url": "https://github.com/gianfrancodemarco/resume-builder/pull/100",
         "merged_at": "2026-10-20T17:04:53Z"
-      }
-    },
-    {
-      "name": "wmentor/go-magnetar",
-      "url": "https://github.com/wmentor/go-magnetar",
-      "stars": 31,
-      "language": "Go",
-      "merged": 1,
-      "latest": {
-        "repository": "wmentor/go-magnetar",
-        "number": 150,
-        "title": "fix(help): return markdown through command output",
-        "url": "https://github.com/wmentor/go-magnetar/pull/150",
-        "merged_at": "2026-10-18T06:27:49Z"
       }
     },
     {
@@ -1381,15 +1409,15 @@
     {
       "name": "newoxanamerym/GoVex",
       "url": "https://github.com/newoxanamerym/GoVex",
-      "stars": 12,
+      "stars": 13,
       "language": "Go",
-      "merged": 4,
+      "merged": 5,
       "latest": {
         "repository": "newoxanamerym/GoVex",
-        "number": 261,
-        "title": "perf(flow): keep small notification snapshots on the stack",
-        "url": "https://github.com/newoxanamerym/GoVex/pull/261",
-        "merged_at": "2026-12-16T09:47:46Z"
+        "number": 301,
+        "title": "fix(lsp): keep prop defaults and grouped imports out of shadow Go",
+        "url": "https://github.com/newoxanamerym/GoVex/pull/301",
+        "merged_at": "2026-12-18T06:43:14Z"
       }
     },
     {
@@ -1548,6 +1576,41 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "newoxanamerym/GoVex",
+      "number": 301,
+      "title": "fix(lsp): keep prop defaults and grouped imports out of shadow Go",
+      "url": "https://github.com/newoxanamerym/GoVex/pull/301",
+      "merged_at": "2026-12-18T06:43:14Z"
+    },
+    {
+      "repository": "qax-os/excelize",
+      "number": 2582,
+      "title": "Ignore namespace declarations when decoding cell attributes",
+      "url": "https://github.com/qax-os/excelize/pull/2582",
+      "merged_at": "2026-12-18T04:20:21Z"
+    },
+    {
+      "repository": "yuefdev/ssd-sentinel",
+      "number": 61,
+      "title": "Integrate six drive telemetry changes and publish the first-contribution guide",
+      "url": "https://github.com/yuefdev/ssd-sentinel/pull/61",
+      "merged_at": "2026-12-18T04:11:58Z"
+    },
+    {
+      "repository": "dromara/carbon",
+      "number": 435,
+      "title": "fix(type): handle typed nil time pointers in Scan",
+      "url": "https://github.com/dromara/carbon/pull/435",
+      "merged_at": "2026-12-18T03:31:02Z"
+    },
+    {
+      "repository": "air-verse/air",
+      "number": 980,
+      "title": "fix: respect duration strings in --build.kill_delay",
+      "url": "https://github.com/air-verse/air/pull/980",
+      "merged_at": "2026-12-18T01:47:41Z"
+    },
     {
       "repository": "duke-git/lancet",
       "number": 462,
