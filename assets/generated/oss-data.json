@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-18",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 273,
+  "total_merged": 274,
   "upstream_merged": 247,
   "upstream_repositories": 112,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 324669,
+      "stars": 324706,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121728,
+      "stars": 121742,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90292,
+      "stars": 90305,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65285,
+      "stars": 65291,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61627,
+      "stars": 61630,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22306,
+      "stars": 22307,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21191,
+      "stars": 21190,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19548,
+      "stars": 19547,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16704,
+      "stars": 16705,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16483,
+      "stars": 16484,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14156,
+      "stars": 14158,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14096,
+      "stars": 14098,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12488,
+      "stars": 12489,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6674,
+      "stars": 6676,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -471,7 +471,7 @@
     {
       "name": "pterm/pterm",
       "url": "https://github.com/pterm/pterm",
-      "stars": 5575,
+      "stars": 5574,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -499,7 +499,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5224,
+      "stars": 5223,
       "language": "Go",
       "merged": 3,
       "latest": {
@@ -653,7 +653,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3160,
+      "stars": 3161,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -681,7 +681,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3042,
+      "stars": 3041,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -835,7 +835,7 @@
     {
       "name": "gophertools/requests",
       "url": "https://github.com/gophertools/requests",
-      "stars": 1671,
+      "stars": 1670,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -905,7 +905,7 @@
     {
       "name": "huandu/xstrings",
       "url": "https://github.com/huandu/xstrings",
-      "stars": 1414,
+      "stars": 1413,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -947,7 +947,7 @@
     {
       "name": "gookit/validate",
       "url": "https://github.com/gookit/validate",
-      "stars": 1167,
+      "stars": 1166,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -1017,7 +1017,7 @@
     {
       "name": "ohler55/ojg",
       "url": "https://github.com/ohler55/ojg",
-      "stars": 957,
+      "stars": 958,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -1059,7 +1059,7 @@
     {
       "name": "go-faker/faker",
       "url": "https://github.com/go-faker/faker",
-      "stars": 870,
+      "stars": 869,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1171,7 +1171,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 691,
+      "stars": 695,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1255,7 +1255,7 @@
     {
       "name": "ndycode/oc-codex-multi-auth",
       "url": "https://github.com/ndycode/oc-codex-multi-auth",
-      "stars": 217,
+      "stars": 218,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1269,7 +1269,7 @@
     {
       "name": "tracel-ai/burn-onnx",
       "url": "https://github.com/tracel-ai/burn-onnx",
-      "stars": 167,
+      "stars": 168,
       "language": "Rust",
       "merged": 3,
       "latest": {
@@ -1576,6 +1576,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "yuefdev/ssd-sentinel",
+      "number": 84,
+      "title": "Show power cycles in reports and avoid duplicate model names in alerts",
+      "url": "https://github.com/yuefdev/ssd-sentinel/pull/84",
+      "merged_at": "2026-12-18T21:31:37Z"
+    },
     {
       "repository": "gookit/color",
       "number": 155,
