@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-18",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 270,
-  "upstream_merged": 244,
+  "total_merged": 273,
+  "upstream_merged": 247,
   "upstream_repositories": 112,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 324593,
+      "stars": 324669,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121709,
+      "stars": 121728,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90265,
+      "stars": 90292,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65274,
+      "stars": 65285,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61620,
+      "stars": 61627,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47314,
+      "stars": 47316,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28993,
+      "stars": 28994,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24527,
+      "stars": 24528,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24211,
+      "stars": 24212,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "air-verse/air",
       "url": "https://github.com/air-verse/air",
-      "stars": 24203,
+      "stars": 24204,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21566,
+      "stars": 21570,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21190,
+      "stars": 21191,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19549,
+      "stars": 19548,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16701,
+      "stars": 16704,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16483,
+      "stars": 16486,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16481,
+      "stars": 16483,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14149,
+      "stars": 14156,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14095,
+      "stars": 14096,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13855,
+      "stars": 13856,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13483,
+      "stars": 13484,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12487,
+      "stars": 12488,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10062,
+      "stars": 10066,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7351,
+      "stars": 7353,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6670,
+      "stars": 6674,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -739,13 +739,13 @@
       "url": "https://github.com/gookit/goutil",
       "stars": 2367,
       "language": "Go",
-      "merged": 17,
+      "merged": 18,
       "latest": {
         "repository": "gookit/goutil",
-        "number": 362,
-        "title": "fix(timex): keep the target date across midnight DST gaps",
-        "url": "https://github.com/gookit/goutil/pull/362",
-        "merged_at": "2026-12-15T16:02:39Z"
+        "number": 368,
+        "title": "fix(timex): keep calendar ranges on the right day across midnight gaps",
+        "url": "https://github.com/gookit/goutil/pull/368",
+        "merged_at": "2026-12-18T15:10:48Z"
       }
     },
     {
@@ -851,13 +851,13 @@
       "url": "https://github.com/gookit/color",
       "stars": 1607,
       "language": "Go",
-      "merged": 3,
+      "merged": 4,
       "latest": {
         "repository": "gookit/color",
-        "number": 149,
-        "title": "Validate the rgb() wrapper before converting to HSL",
-        "url": "https://github.com/gookit/color/pull/149",
-        "merged_at": "2026-12-15T08:07:30Z"
+        "number": 155,
+        "title": "Parse spaces around commas in RGB tags and option lists",
+        "url": "https://github.com/gookit/color/pull/155",
+        "merged_at": "2026-12-18T15:11:29Z"
       }
     },
     {
@@ -949,13 +949,13 @@
       "url": "https://github.com/gookit/validate",
       "stars": 1167,
       "language": "Go",
-      "merged": 1,
+      "merged": 2,
       "latest": {
         "repository": "gookit/validate",
-        "number": 378,
-        "title": "Reject pointers to empty strings in required_unless",
-        "url": "https://github.com/gookit/validate/pull/378",
-        "merged_at": "2026-12-15T08:07:14Z"
+        "number": 385,
+        "title": "fix(validators): keep large unsigned IDs distinct in enum rules",
+        "url": "https://github.com/gookit/validate/pull/385",
+        "merged_at": "2026-12-18T15:11:11Z"
       }
     },
     {
@@ -1031,7 +1031,7 @@
     {
       "name": "cloudwego/sonic-rs",
       "url": "https://github.com/cloudwego/sonic-rs",
-      "stars": 955,
+      "stars": 954,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -1171,7 +1171,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 687,
+      "stars": 691,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1283,7 +1283,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 145,
+      "stars": 146,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1576,6 +1576,27 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "gookit/color",
+      "number": 155,
+      "title": "Parse spaces around commas in RGB tags and option lists",
+      "url": "https://github.com/gookit/color/pull/155",
+      "merged_at": "2026-12-18T15:11:29Z"
+    },
+    {
+      "repository": "gookit/validate",
+      "number": 385,
+      "title": "fix(validators): keep large unsigned IDs distinct in enum rules",
+      "url": "https://github.com/gookit/validate/pull/385",
+      "merged_at": "2026-12-18T15:11:11Z"
+    },
+    {
+      "repository": "gookit/goutil",
+      "number": 368,
+      "title": "fix(timex): keep calendar ranges on the right day across midnight gaps",
+      "url": "https://github.com/gookit/goutil/pull/368",
+      "merged_at": "2026-12-18T15:10:48Z"
+    },
     {
       "repository": "yuefdev/ssd-sentinel",
       "number": 73,
