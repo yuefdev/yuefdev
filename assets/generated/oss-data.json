@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 324736,
+      "stars": 324822,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121720,
+      "stars": 121745,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90317,
+      "stars": 90340,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65293,
+      "stars": 65309,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61636,
+      "stars": 61642,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47316,
+      "stars": 47317,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43547,
+      "stars": 43551,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28994,
+      "stars": 28993,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24526,
+      "stars": 24527,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24213,
+      "stars": 24214,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22305,
+      "stars": 22306,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21569,
+      "stars": 21570,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19548,
+      "stars": 19549,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16705,
+      "stars": 16713,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16485,
+      "stars": 16486,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14161,
+      "stars": 14166,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14098,
+      "stars": 14099,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10066,
+      "stars": 10065,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -401,7 +401,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7543,
+      "stars": 7544,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6681,
+      "stars": 6685,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -527,7 +527,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4906,
+      "stars": 4907,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -653,7 +653,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3161,
+      "stars": 3162,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -723,7 +723,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2703,
+      "stars": 2704,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -1115,7 +1115,7 @@
     {
       "name": "andybalholm/cascadia",
       "url": "https://github.com/andybalholm/cascadia",
-      "stars": 762,
+      "stars": 763,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1171,7 +1171,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 697,
+      "stars": 700,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1283,7 +1283,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 148,
+      "stars": 149,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
