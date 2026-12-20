@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/orbit-mobile.gif">
+  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/orbit.gif" alt="yuefdev · Kara deliğin çevresindeki mavi diskte bir ışık parıltısı hızlanarak ilerliyor." width="1260">
+</picture>
+
 ### Projeler
 
 [**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel), Windows ve Linux’ta disk sağlığını izler ve silinen dosyaları kurtarır. Bir kullanıcı diske yazılan veri aniden arttığında [uyarı almak istedi](https://github.com/yuefdev/ssd-sentinel/issues/31). Özelliği 17 saat sonra [Windows için yayımladım](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0).

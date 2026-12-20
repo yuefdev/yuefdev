@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/orbit-mobile.gif">
+  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/orbit.gif" alt="yuefdev · A glint of light races along the blue disk around a black hole." width="1260">
+</picture>
+
 ### Selected work
 
 [**SSD Sentinel**](https://github.com/yuefdev/ssd-sentinel) monitors drive health and recovers files on Windows and Linux. Alerts for sudden spikes in disk writes went from [feature request](https://github.com/yuefdev/ssd-sentinel/issues/31) to [Windows release](https://github.com/yuefdev/ssd-sentinel/releases/tag/v1.13.0) in 17 hours.
