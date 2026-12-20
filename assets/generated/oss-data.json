@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 325638,
+      "stars": 325744,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121860,
+      "stars": 121871,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90483,
+      "stars": 90508,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65390,
+      "stars": 65396,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61696,
+      "stars": 61709,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47332,
+      "stars": 47331,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43560,
+      "stars": 43561,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28993,
+      "stars": 28994,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24531,
+      "stars": 24532,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24220,
+      "stars": 24221,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21188,
+      "stars": 21189,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16732,
+      "stars": 16735,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4916,
+      "stars": 4917,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -667,7 +667,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3164,
+      "stars": 3165,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -1155,6 +1155,20 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 736,
+      "language": "Python",
+      "merged": 5,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 255,
+        "title": "test(data): release cache mappings before simulating a missing file",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
+        "merged_at": "2026-12-16T05:02:45Z"
+      }
+    },
+    {
       "name": "bmatcuk/doublestar",
       "url": "https://github.com/bmatcuk/doublestar",
       "stars": 734,
@@ -1166,20 +1180,6 @@
         "title": "fix: preserve segment position across brace alternatives",
         "url": "https://github.com/bmatcuk/doublestar/pull/125",
         "merged_at": "2026-10-24T13:18:25Z"
-      }
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 734,
-      "language": "Python",
-      "merged": 5,
-      "latest": {
-        "repository": "HappyFox001/CleanJepa",
-        "number": 255,
-        "title": "test(data): release cache mappings before simulating a missing file",
-        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
-        "merged_at": "2026-12-16T05:02:45Z"
       }
     },
     {
@@ -1297,7 +1297,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 152,
+      "stars": 154,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1423,7 +1423,7 @@
     {
       "name": "newoxanamerym/GoVex",
       "url": "https://github.com/newoxanamerym/GoVex",
-      "stars": 13,
+      "stars": 14,
       "language": "Go",
       "merged": 5,
       "latest": {
