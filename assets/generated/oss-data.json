@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
   "total_merged": 279,
   "upstream_merged": 250,
@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 325744,
+      "stars": 325807,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121871,
+      "stars": 121886,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90508,
+      "stars": 90520,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65396,
+      "stars": 65404,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61709,
+      "stars": 61721,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47331,
+      "stars": 47332,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43561,
+      "stars": 43563,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24532,
+      "stars": 24533,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24221,
+      "stars": 24220,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21578,
+      "stars": 21580,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21189,
+      "stars": 21190,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20254,
+      "stars": 20255,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16735,
+      "stars": 16739,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16493,
+      "stars": 16494,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 15003,
+      "stars": 15004,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14181,
+      "stars": 14183,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7542,
+      "stars": 7544,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6701,
+      "stars": 6699,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -597,7 +597,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4088,
+      "stars": 4091,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -667,7 +667,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3165,
+      "stars": 3167,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -737,7 +737,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2710,
+      "stars": 2711,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -1157,7 +1157,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 736,
+      "stars": 737,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1255,7 +1255,7 @@
     {
       "name": "etemesi254/zune-image",
       "url": "https://github.com/etemesi254/zune-image",
-      "stars": 518,
+      "stars": 519,
       "language": "Rust",
       "merged": 2,
       "latest": {
@@ -1297,7 +1297,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 154,
+      "stars": 155,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1407,6 +1407,20 @@
       }
     },
     {
+      "name": "newoxanamerym/GoVex",
+      "url": "https://github.com/newoxanamerym/GoVex",
+      "stars": 15,
+      "language": "Go",
+      "merged": 5,
+      "latest": {
+        "repository": "newoxanamerym/GoVex",
+        "number": 301,
+        "title": "fix(lsp): keep prop defaults and grouped imports out of shadow Go",
+        "url": "https://github.com/newoxanamerym/GoVex/pull/301",
+        "merged_at": "2026-12-18T06:43:14Z"
+      }
+    },
+    {
       "name": "LeagueToolkit/league-toolkit",
       "url": "https://github.com/LeagueToolkit/league-toolkit",
       "stars": 14,
@@ -1418,20 +1432,6 @@
         "title": "fix(ltk_anim): error on malformed input",
         "url": "https://github.com/LeagueToolkit/league-toolkit/pull/236",
         "merged_at": "2026-09-13T22:46:46Z"
-      }
-    },
-    {
-      "name": "newoxanamerym/GoVex",
-      "url": "https://github.com/newoxanamerym/GoVex",
-      "stars": 14,
-      "language": "Go",
-      "merged": 5,
-      "latest": {
-        "repository": "newoxanamerym/GoVex",
-        "number": 301,
-        "title": "fix(lsp): keep prop defaults and grouped imports out of shadow Go",
-        "url": "https://github.com/newoxanamerym/GoVex/pull/301",
-        "merged_at": "2026-12-18T06:43:14Z"
       }
     },
     {
