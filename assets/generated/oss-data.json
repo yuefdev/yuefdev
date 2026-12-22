@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-22",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 279,
-  "upstream_merged": 250,
+  "total_merged": 280,
+  "upstream_merged": 251,
   "upstream_repositories": 113,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 326528,
+      "stars": 326682,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121976,
+      "stars": 122008,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90711,
+      "stars": 90760,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65504,
+      "stars": 65522,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61760,
+      "stars": 61770,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43578,
+      "stars": 43582,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24536,
+      "stars": 24538,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24227,
+      "stars": 24233,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "air-verse/air",
       "url": "https://github.com/air-verse/air",
-      "stars": 24210,
+      "stars": 24211,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21588,
+      "stars": 21591,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21192,
+      "stars": 21191,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20255,
+      "stars": 20256,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19556,
+      "stars": 19559,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16787,
+      "stars": 16797,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16509,
+      "stars": 16513,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16505,
+      "stars": 16506,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 15004,
+      "stars": 15005,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14198,
+      "stars": 14197,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14115,
+      "stars": 14117,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,21 +317,21 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13864,
+      "stars": 13865,
       "language": "Python",
-      "merged": 2,
+      "merged": 3,
       "latest": {
         "repository": "neuml/txtai",
-        "number": 1877,
-        "title": "Handle NumPy arrays when building Tabular text",
-        "url": "https://github.com/neuml/txtai/pull/1877",
-        "merged_at": "2026-12-15T21:19:54Z"
+        "number": 1942,
+        "title": "Preserve large integer IDs when a Tabular record omits an ID",
+        "url": "https://github.com/neuml/txtai/pull/1942",
+        "merged_at": "2026-12-22T14:49:53Z"
       }
     },
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13489,
+      "stars": 13487,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12501,
+      "stars": 12503,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -359,7 +359,7 @@
     {
       "name": "go-resty/resty",
       "url": "https://github.com/go-resty/resty",
-      "stars": 11835,
+      "stars": 11836,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -387,7 +387,7 @@
     {
       "name": "PyGithub/PyGithub",
       "url": "https://github.com/PyGithub/PyGithub",
-      "stars": 7829,
+      "stars": 7828,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7545,
+      "stars": 7546,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7363,
+      "stars": 7364,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6707,
+      "stars": 6709,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -527,7 +527,7 @@
     {
       "name": "alecthomas/chroma",
       "url": "https://github.com/alecthomas/chroma",
-      "stars": 5105,
+      "stars": 5106,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4929,
+      "stars": 4931,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -569,7 +569,7 @@
     {
       "name": "rapidfuzz/RapidFuzz",
       "url": "https://github.com/rapidfuzz/RapidFuzz",
-      "stars": 4258,
+      "stars": 4261,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -611,7 +611,7 @@
     {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3992,
+      "stars": 3991,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -849,7 +849,7 @@
     {
       "name": "gophertools/requests",
       "url": "https://github.com/gophertools/requests",
-      "stars": 1670,
+      "stars": 1669,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -947,7 +947,7 @@
     {
       "name": "dlclark/regexp2",
       "url": "https://github.com/dlclark/regexp2",
-      "stars": 1204,
+      "stars": 1205,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -1127,6 +1127,20 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 773,
+      "language": "Python",
+      "merged": 5,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 255,
+        "title": "test(data): release cache mappings before simulating a missing file",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
+        "merged_at": "2026-12-16T05:02:45Z"
+      }
+    },
+    {
       "name": "andybalholm/cascadia",
       "url": "https://github.com/andybalholm/cascadia",
       "stars": 763,
@@ -1138,20 +1152,6 @@
         "title": "Respect language overrides in :lang selectors",
         "url": "https://github.com/andybalholm/cascadia/pull/76",
         "merged_at": "2026-10-19T18:02:42Z"
-      }
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 763,
-      "language": "Python",
-      "merged": 5,
-      "latest": {
-        "repository": "HappyFox001/CleanJepa",
-        "number": 255,
-        "title": "test(data): release cache mappings before simulating a missing file",
-        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
-        "merged_at": "2026-12-16T05:02:45Z"
       }
     },
     {
@@ -1185,7 +1185,7 @@
     {
       "name": "mattn/go-runewidth",
       "url": "https://github.com/mattn/go-runewidth",
-      "stars": 731,
+      "stars": 732,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1227,7 +1227,7 @@
     {
       "name": "gookit/config",
       "url": "https://github.com/gookit/config",
-      "stars": 584,
+      "stars": 585,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1590,6 +1590,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "neuml/txtai",
+      "number": 1942,
+      "title": "Preserve large integer IDs when a Tabular record omits an ID",
+      "url": "https://github.com/neuml/txtai/pull/1942",
+      "merged_at": "2026-12-22T14:49:53Z"
+    },
     {
       "repository": "go-echarts/go-echarts",
       "number": 611,
