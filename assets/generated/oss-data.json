@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 326356,
+      "stars": 326528,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121946,
+      "stars": 121976,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90662,
+      "stars": 90711,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65474,
+      "stars": 65504,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61757,
+      "stars": 61760,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47338,
+      "stars": 47344,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43575,
+      "stars": 43578,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28995,
+      "stars": 28993,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24535,
+      "stars": 24536,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "air-verse/air",
       "url": "https://github.com/air-verse/air",
-      "stars": 24208,
+      "stars": 24210,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21587,
+      "stars": 21588,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21193,
+      "stars": 21192,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20256,
+      "stars": 20255,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16772,
+      "stars": 16787,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -245,23 +245,9 @@
       }
     },
     {
-      "name": "tracel-ai/burn",
-      "url": "https://github.com/tracel-ai/burn",
-      "stars": 16504,
-      "language": "Rust",
-      "merged": 4,
-      "latest": {
-        "repository": "tracel-ai/burn",
-        "number": 5662,
-        "title": "fix(flex): propagate NaN through max pooling",
-        "url": "https://github.com/tracel-ai/burn/pull/5662",
-        "merged_at": "2026-09-15T15:33:33Z"
-      }
-    },
-    {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16497,
+      "stars": 16509,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -270,6 +256,20 @@
         "title": "fix: remove entries in map_values when the expression returns nothing",
         "url": "https://github.com/mikefarah/yq/pull/2862",
         "merged_at": "2026-10-20T22:27:57Z"
+      }
+    },
+    {
+      "name": "tracel-ai/burn",
+      "url": "https://github.com/tracel-ai/burn",
+      "stars": 16505,
+      "language": "Rust",
+      "merged": 4,
+      "latest": {
+        "repository": "tracel-ai/burn",
+        "number": 5662,
+        "title": "fix(flex): propagate NaN through max pooling",
+        "url": "https://github.com/tracel-ai/burn/pull/5662",
+        "merged_at": "2026-09-15T15:33:33Z"
       }
     },
     {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14194,
+      "stars": 14198,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14114,
+      "stars": 14115,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13859,
+      "stars": 13864,
       "language": "Python",
       "merged": 2,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13488,
+      "stars": 13489,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12499,
+      "stars": 12501,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -401,7 +401,7 @@
     {
       "name": "go-echarts/go-echarts",
       "url": "https://github.com/go-echarts/go-echarts",
-      "stars": 7655,
+      "stars": 7656,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7544,
+      "stars": 7545,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7360,
+      "stars": 7363,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6706,
+      "stars": 6707,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -513,7 +513,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5224,
+      "stars": 5223,
       "language": "Go",
       "merged": 3,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4926,
+      "stars": 4929,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -597,7 +597,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4093,
+      "stars": 4095,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -625,7 +625,7 @@
     {
       "name": "itchyny/gojq",
       "url": "https://github.com/itchyny/gojq",
-      "stars": 3833,
+      "stars": 3834,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -667,7 +667,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3167,
+      "stars": 3168,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -709,7 +709,7 @@
     {
       "name": "kayak/pypika",
       "url": "https://github.com/kayak/pypika",
-      "stars": 2928,
+      "stars": 2929,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -751,7 +751,7 @@
     {
       "name": "gookit/goutil",
       "url": "https://github.com/gookit/goutil",
-      "stars": 2367,
+      "stars": 2366,
       "language": "Go",
       "merged": 18,
       "latest": {
@@ -989,7 +989,7 @@
     {
       "name": "tox-dev/platformdirs",
       "url": "https://github.com/tox-dev/platformdirs",
-      "stars": 1016,
+      "stars": 1017,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -1045,7 +1045,7 @@
     {
       "name": "cloudwego/sonic-rs",
       "url": "https://github.com/cloudwego/sonic-rs",
-      "stars": 955,
+      "stars": 956,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -1143,7 +1143,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 760,
+      "stars": 763,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1241,7 +1241,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 582,
+      "stars": 583,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1351,6 +1351,20 @@
       }
     },
     {
+      "name": "onurbaydas/VirtoMir",
+      "url": "https://github.com/onurbaydas/VirtoMir",
+      "stars": 28,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "onurbaydas/VirtoMir",
+        "number": 8,
+        "title": "test: cover UI formatting boundaries",
+        "url": "https://github.com/onurbaydas/VirtoMir/pull/8",
+        "merged_at": "2026-10-17T22:20:08Z"
+      }
+    },
+    {
       "name": "MakeItEzzz555/tuck-bit",
       "url": "https://github.com/MakeItEzzz555/tuck-bit",
       "stars": 27,
@@ -1362,20 +1376,6 @@
         "title": "Test privacy-audit boundaries and failure handling",
         "url": "https://github.com/MakeItEzzz555/tuck-bit/pull/7",
         "merged_at": "2026-10-18T06:57:46Z"
-      }
-    },
-    {
-      "name": "onurbaydas/VirtoMir",
-      "url": "https://github.com/onurbaydas/VirtoMir",
-      "stars": 27,
-      "language": "Go",
-      "merged": 1,
-      "latest": {
-        "repository": "onurbaydas/VirtoMir",
-        "number": 8,
-        "title": "test: cover UI formatting boundaries",
-        "url": "https://github.com/onurbaydas/VirtoMir/pull/8",
-        "merged_at": "2026-10-17T22:20:08Z"
       }
     },
     {
