@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
   "total_merged": 279,
   "upstream_merged": 250,
@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 326209,
+      "stars": 326356,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 121940,
+      "stars": 121946,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90616,
+      "stars": 90662,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65464,
+      "stars": 65474,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61750,
+      "stars": 61757,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47337,
+      "stars": 47338,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28994,
+      "stars": 28995,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24533,
+      "stars": 24535,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24226,
+      "stars": 24227,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21586,
+      "stars": 21587,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21194,
+      "stars": 21193,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19555,
+      "stars": 19556,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16756,
+      "stars": 16772,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16499,
+      "stars": 16504,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16488,
+      "stars": 16497,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14189,
+      "stars": 14194,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14111,
+      "stars": 14114,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12498,
+      "stars": 12499,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10069,
+      "stars": 10072,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7543,
+      "stars": 7544,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7359,
+      "stars": 7360,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6704,
+      "stars": 6706,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -513,7 +513,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5223,
+      "stars": 5224,
       "language": "Go",
       "merged": 3,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4925,
+      "stars": 4926,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "olekukonko/tablewriter",
       "url": "https://github.com/olekukonko/tablewriter",
-      "stars": 4832,
+      "stars": 4833,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -597,7 +597,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4092,
+      "stars": 4093,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -611,7 +611,7 @@
     {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3993,
+      "stars": 3992,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -737,7 +737,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2716,
+      "stars": 2717,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -807,7 +807,7 @@
     {
       "name": "gabriel-vasile/mimetype",
       "url": "https://github.com/gabriel-vasile/mimetype",
-      "stars": 2032,
+      "stars": 2033,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -975,7 +975,7 @@
     {
       "name": "paulmach/orb",
       "url": "https://github.com/paulmach/orb",
-      "stars": 1144,
+      "stars": 1145,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1143,7 +1143,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 755,
+      "stars": 760,
       "language": "Python",
       "merged": 5,
       "latest": {
@@ -1241,7 +1241,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 581,
+      "stars": 582,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
