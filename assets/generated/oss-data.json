@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 326682,
+      "stars": 326811,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122008,
+      "stars": 122020,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90760,
+      "stars": 90801,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65522,
+      "stars": 65537,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61770,
+      "stars": 61782,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24538,
+      "stars": 24536,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22306,
+      "stars": 22307,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21591,
+      "stars": 21592,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21191,
+      "stars": 21193,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20256,
+      "stars": 20255,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -219,7 +219,7 @@
     {
       "name": "joke2k/faker",
       "url": "https://github.com/joke2k/faker",
-      "stars": 19559,
+      "stars": 19561,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16797,
+      "stars": 16801,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -247,7 +247,7 @@
     {
       "name": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
-      "stars": 16513,
+      "stars": 16514,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14197,
+      "stars": 14200,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14117,
+      "stars": 14120,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13865,
+      "stars": 13866,
       "language": "Python",
       "merged": 3,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13487,
+      "stars": 13488,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10072,
+      "stars": 10071,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -401,7 +401,7 @@
     {
       "name": "go-echarts/go-echarts",
       "url": "https://github.com/go-echarts/go-echarts",
-      "stars": 7656,
+      "stars": 7655,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7364,
+      "stars": 7365,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6709,
+      "stars": 6714,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -457,7 +457,7 @@
     {
       "name": "caarlos0/env",
       "url": "https://github.com/caarlos0/env",
-      "stars": 6371,
+      "stars": 6372,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4931,
+      "stars": 4933,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -597,7 +597,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4095,
+      "stars": 4096,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -1087,7 +1087,7 @@
     {
       "name": "go-test/deep",
       "url": "https://github.com/go-test/deep",
-      "stars": 792,
+      "stars": 793,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1113,6 +1113,20 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 781,
+      "language": "Python",
+      "merged": 5,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 255,
+        "title": "test(data): release cache mappings before simulating a missing file",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
+        "merged_at": "2026-12-16T05:02:45Z"
+      }
+    },
+    {
       "name": "python-humanize/humanize",
       "url": "https://github.com/python-humanize/humanize",
       "stars": 779,
@@ -1124,20 +1138,6 @@
         "title": "Document local test setup and pytest commands",
         "url": "https://github.com/python-humanize/humanize/pull/435",
         "merged_at": "2026-10-25T13:17:35Z"
-      }
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 773,
-      "language": "Python",
-      "merged": 5,
-      "latest": {
-        "repository": "HappyFox001/CleanJepa",
-        "number": 255,
-        "title": "test(data): release cache mappings before simulating a missing file",
-        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
-        "merged_at": "2026-12-16T05:02:45Z"
       }
     },
     {
@@ -1241,7 +1241,7 @@
     {
       "name": "CoWork-OS/CoWork-OS",
       "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "stars": 583,
+      "stars": 584,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1255,7 +1255,7 @@
     {
       "name": "etemesi254/zune-image",
       "url": "https://github.com/etemesi254/zune-image",
-      "stars": 519,
+      "stars": 520,
       "language": "Rust",
       "merged": 2,
       "latest": {
@@ -1269,7 +1269,7 @@
     {
       "name": "ndycode/oc-codex-multi-auth",
       "url": "https://github.com/ndycode/oc-codex-multi-auth",
-      "stars": 218,
+      "stars": 219,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1381,7 +1381,7 @@
     {
       "name": "chinthanasathyajithcs/qpaste",
       "url": "https://github.com/chinthanasathyajithcs/qpaste",
-      "stars": 21,
+      "stars": 22,
       "language": "Python",
       "merged": 1,
       "latest": {
