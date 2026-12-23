@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-23",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 280,
-  "upstream_merged": 251,
+  "total_merged": 281,
+  "upstream_merged": 252,
   "upstream_repositories": 113,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 326937,
+      "stars": 327144,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122037,
+      "stars": 122065,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90826,
+      "stars": 90879,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 65546,
+      "stars": 65582,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61785,
+      "stars": 61797,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47348,
+      "stars": 47355,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43583,
+      "stars": 43591,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24536,
+      "stars": 24537,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22307,
+      "stars": 22305,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21593,
+      "stars": 21594,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21193,
+      "stars": 21192,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20255,
+      "stars": 20256,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16806,
+      "stars": 16826,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16508,
+      "stars": 16509,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14205,
+      "stars": 14207,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14122,
+      "stars": 14125,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13866,
+      "stars": 13867,
       "language": "Python",
       "merged": 3,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10071,
+      "stars": 10072,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7366,
+      "stars": 7370,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6716,
+      "stars": 6721,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -513,7 +513,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5223,
+      "stars": 5224,
       "language": "Go",
       "merged": 3,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4935,
+      "stars": 4940,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "olekukonko/tablewriter",
       "url": "https://github.com/olekukonko/tablewriter",
-      "stars": 4833,
+      "stars": 4832,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -569,7 +569,7 @@
     {
       "name": "rapidfuzz/RapidFuzz",
       "url": "https://github.com/rapidfuzz/RapidFuzz",
-      "stars": 4261,
+      "stars": 4262,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -611,7 +611,7 @@
     {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3991,
+      "stars": 3992,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -667,7 +667,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3168,
+      "stars": 3169,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -695,7 +695,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3042,
+      "stars": 3043,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -723,7 +723,7 @@
     {
       "name": "spf13/pflag",
       "url": "https://github.com/spf13/pflag",
-      "stars": 2790,
+      "stars": 2791,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -737,7 +737,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2715,
+      "stars": 2717,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -1045,7 +1045,7 @@
     {
       "name": "cloudwego/sonic-rs",
       "url": "https://github.com/cloudwego/sonic-rs",
-      "stars": 956,
+      "stars": 957,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -1099,6 +1099,20 @@
       }
     },
     {
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "stars": 786,
+      "language": "Python",
+      "merged": 6,
+      "latest": {
+        "repository": "HappyFox001/CleanJepa",
+        "number": 265,
+        "title": "fix(eval): reject non-finite features before ranking",
+        "url": "https://github.com/HappyFox001/CleanJepa/pull/265",
+        "merged_at": "2026-12-23T10:44:44Z"
+      }
+    },
+    {
       "name": "antchfx/htmlquery",
       "url": "https://github.com/antchfx/htmlquery",
       "stars": 785,
@@ -1110,20 +1124,6 @@
         "title": "Clear the attribute cursor when moving to the root",
         "url": "https://github.com/antchfx/htmlquery/pull/84",
         "merged_at": "2026-10-19T13:58:03Z"
-      }
-    },
-    {
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 783,
-      "language": "Python",
-      "merged": 5,
-      "latest": {
-        "repository": "HappyFox001/CleanJepa",
-        "number": 255,
-        "title": "test(data): release cache mappings before simulating a missing file",
-        "url": "https://github.com/HappyFox001/CleanJepa/pull/255",
-        "merged_at": "2026-12-16T05:02:45Z"
       }
     },
     {
@@ -1297,7 +1297,7 @@
     {
       "name": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 158,
+      "stars": 162,
       "language": "JavaScript",
       "merged": 3,
       "latest": {
@@ -1311,7 +1311,7 @@
     {
       "name": "prakhar1605/Opencollab-mcp",
       "url": "https://github.com/prakhar1605/Opencollab-mcp",
-      "stars": 47,
+      "stars": 48,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -1407,16 +1407,16 @@
       }
     },
     {
-      "name": "newoxanamerym/GoVex",
-      "url": "https://github.com/newoxanamerym/GoVex",
+      "name": "govex-go/govex",
+      "url": "https://github.com/govex-go/govex",
       "stars": 15,
       "language": "Go",
       "merged": 5,
       "latest": {
-        "repository": "newoxanamerym/GoVex",
+        "repository": "govex-go/govex",
         "number": 301,
         "title": "fix(lsp): keep prop defaults and grouped imports out of shadow Go",
-        "url": "https://github.com/newoxanamerym/GoVex/pull/301",
+        "url": "https://github.com/govex-go/govex/pull/301",
         "merged_at": "2026-12-18T06:43:14Z"
       }
     },
@@ -1591,6 +1591,13 @@
   ],
   "pull_requests": [
     {
+      "repository": "HappyFox001/CleanJepa",
+      "number": 265,
+      "title": "fix(eval): reject non-finite features before ranking",
+      "url": "https://github.com/HappyFox001/CleanJepa/pull/265",
+      "merged_at": "2026-12-23T10:44:44Z"
+    },
+    {
       "repository": "neuml/txtai",
       "number": 1942,
       "title": "Preserve large integer IDs when a Tabular record omits an ID",
@@ -1668,10 +1675,10 @@
       "merged_at": "2026-12-18T11:17:29Z"
     },
     {
-      "repository": "newoxanamerym/GoVex",
+      "repository": "govex-go/govex",
       "number": 301,
       "title": "fix(lsp): keep prop defaults and grouped imports out of shadow Go",
-      "url": "https://github.com/newoxanamerym/GoVex/pull/301",
+      "url": "https://github.com/govex-go/govex/pull/301",
       "merged_at": "2026-12-18T06:43:14Z"
     },
     {
@@ -1710,10 +1717,10 @@
       "merged_at": "2026-12-17T08:49:50Z"
     },
     {
-      "repository": "newoxanamerym/GoVex",
+      "repository": "govex-go/govex",
       "number": 261,
       "title": "perf(flow): keep small notification snapshots on the stack",
-      "url": "https://github.com/newoxanamerym/GoVex/pull/261",
+      "url": "https://github.com/govex-go/govex/pull/261",
       "merged_at": "2026-12-16T09:47:46Z"
     },
     {
@@ -1829,24 +1836,24 @@
       "merged_at": "2026-12-15T06:38:40Z"
     },
     {
-      "repository": "newoxanamerym/GoVex",
+      "repository": "govex-go/govex",
       "number": 234,
       "title": "fix(lsp): close tracked shadows and answer malformed position requests",
-      "url": "https://github.com/newoxanamerym/GoVex/pull/234",
+      "url": "https://github.com/govex-go/govex/pull/234",
       "merged_at": "2026-12-15T06:38:22Z"
     },
     {
-      "repository": "newoxanamerym/GoVex",
+      "repository": "govex-go/govex",
       "number": 233,
       "title": "fix(router): skip layouts when the page rejects route parameters",
-      "url": "https://github.com/newoxanamerym/GoVex/pull/233",
+      "url": "https://github.com/govex-go/govex/pull/233",
       "merged_at": "2026-12-15T06:38:17Z"
     },
     {
-      "repository": "newoxanamerym/GoVex",
+      "repository": "govex-go/govex",
       "number": 232,
       "title": "fix(router): only mark internal route paths as active",
-      "url": "https://github.com/newoxanamerym/GoVex/pull/232",
+      "url": "https://github.com/govex-go/govex/pull/232",
       "merged_at": "2026-12-15T06:38:13Z"
     },
     {
