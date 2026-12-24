@@ -32,10 +32,10 @@ When clocks in Santiago skipped midnight, adding one day to 00:30 landed on the 
 <summary>252 merged PRs across 113 external projects</summary>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=608f0e49d8eb">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light-mobile.svg?v=608f0e49d8eb">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark.svg?v=608f0e49d8eb">
-  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light.svg?v=608f0e49d8eb" alt="252 merged PRs across 113 external projects. 281 public PRs merged including my own repositories." width="1200">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark-mobile.svg?v=94aae0ec805b">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light-mobile.svg?v=94aae0ec805b">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-dark.svg?v=94aae0ec805b">
+  <img src="https://raw.githubusercontent.com/yuefdev/yuefdev/main/assets/generated/oss-light.svg?v=94aae0ec805b" alt="252 merged PRs across 113 external projects. 281 public PRs merged including my own repositories." width="1200">
 </picture>
 
 [affaan-m/ECC](https://github.com/affaan-m/ECC/pull/3115) · [rust-lang/rust](https://github.com/rust-lang/rust/pull/162722) · [rtk-ai/rtk](https://github.com/rtk-ai/rtk/pull/4047) · [BerriAI/litellm](https://github.com/BerriAI/litellm/pull/41677) · [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust/pull/3166) · [jgm/pandoc](https://github.com/jgm/pandoc/pull/11873)
