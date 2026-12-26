@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
   "total_merged": 281,
   "upstream_merged": 252,
@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 328898,
+      "stars": 329009,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122101,
+      "stars": 122111,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 91160,
+      "stars": 91174,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 66035,
+      "stars": 66081,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61887,
+      "stars": 61893,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47383,
+      "stars": 47384,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24555,
+      "stars": 24558,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24247,
+      "stars": 24251,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16891,
+      "stars": 16895,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16512,
+      "stars": 16514,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14236,
+      "stars": 14239,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14136,
+      "stars": 14138,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -317,7 +317,7 @@
     {
       "name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13883,
+      "stars": 13885,
       "language": "Python",
       "merged": 3,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13491,
+      "stars": 13490,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10078,
+      "stars": 10080,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6754,
+      "stars": 6755,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "olekukonko/tablewriter",
       "url": "https://github.com/olekukonko/tablewriter",
-      "stars": 4832,
+      "stars": 4833,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -597,7 +597,7 @@
     {
       "name": "aurelio-labs/semantic-router",
       "url": "https://github.com/aurelio-labs/semantic-router",
-      "stars": 4107,
+      "stars": 4109,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -863,7 +863,7 @@
     {
       "name": "gookit/color",
       "url": "https://github.com/gookit/color",
-      "stars": 1608,
+      "stars": 1610,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -1087,7 +1087,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 835,
+      "stars": 840,
       "language": "Python",
       "merged": 6,
       "latest": {
@@ -1281,6 +1281,20 @@
       }
     },
     {
+      "name": "wassim-azi/agy-powerline",
+      "url": "https://github.com/wassim-azi/agy-powerline",
+      "stars": 169,
+      "language": "JavaScript",
+      "merged": 3,
+      "latest": {
+        "repository": "wassim-azi/agy-powerline",
+        "number": 79,
+        "title": "test(exec): cover disk cache and error branches",
+        "url": "https://github.com/wassim-azi/agy-powerline/pull/79",
+        "merged_at": "2026-10-18T07:15:56Z"
+      }
+    },
+    {
       "name": "tracel-ai/burn-onnx",
       "url": "https://github.com/tracel-ai/burn-onnx",
       "stars": 168,
@@ -1292,20 +1306,6 @@
         "title": "Infer Squeeze output rank from runtime axes count",
         "url": "https://github.com/tracel-ai/burn-onnx/pull/525",
         "merged_at": "2026-09-14T20:21:56Z"
-      }
-    },
-    {
-      "name": "wassim-azi/agy-powerline",
-      "url": "https://github.com/wassim-azi/agy-powerline",
-      "stars": 168,
-      "language": "JavaScript",
-      "merged": 3,
-      "latest": {
-        "repository": "wassim-azi/agy-powerline",
-        "number": 79,
-        "title": "test(exec): cover disk cache and error branches",
-        "url": "https://github.com/wassim-azi/agy-powerline/pull/79",
-        "merged_at": "2026-10-18T07:15:56Z"
       }
     },
     {
