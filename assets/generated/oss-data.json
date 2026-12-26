@@ -2,14 +2,14 @@
   "username": "yuefdev",
   "updated": "2026-12-26",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
-  "total_merged": 281,
-  "upstream_merged": 252,
-  "upstream_repositories": 113,
+  "total_merged": 282,
+  "upstream_merged": 253,
+  "upstream_repositories": 114,
   "repositories": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 329243,
+      "stars": 329488,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122143,
+      "stars": 122164,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 91206,
+      "stars": 91241,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 66155,
+      "stars": 66177,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 61906,
+      "stars": 61918,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47385,
+      "stars": 47389,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43625,
+      "stars": 43626,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24557,
+      "stars": 24558,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -135,7 +135,7 @@
     {
       "name": "Tencent/ncnn",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24257,
+      "stars": 24263,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -163,7 +163,7 @@
     {
       "name": "redis/go-redis",
       "url": "https://github.com/redis/go-redis",
-      "stars": 22306,
+      "stars": 22304,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21195,
+      "stars": 21194,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20255,
+      "stars": 20256,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16903,
+      "stars": 16908,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -261,7 +261,7 @@
     {
       "name": "tracel-ai/burn",
       "url": "https://github.com/tracel-ai/burn",
-      "stars": 16516,
+      "stars": 16517,
       "language": "Rust",
       "merged": 4,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14245,
+      "stars": 14253,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -331,7 +331,7 @@
     {
       "name": "plantuml/plantuml",
       "url": "https://github.com/plantuml/plantuml",
-      "stars": 13490,
+      "stars": 13492,
       "language": "Java",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7544,
+      "stars": 7545,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7381,
+      "stars": 7383,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6756,
+      "stars": 6758,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4959,
+      "stars": 4958,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -583,7 +583,7 @@
     {
       "name": "go-ozzo/ozzo-validation",
       "url": "https://github.com/go-ozzo/ozzo-validation",
-      "stars": 4165,
+      "stars": 4166,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -639,7 +639,7 @@
     {
       "name": "go-ini/ini",
       "url": "https://github.com/go-ini/ini",
-      "stars": 3537,
+      "stars": 3538,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -807,7 +807,7 @@
     {
       "name": "gabriel-vasile/mimetype",
       "url": "https://github.com/gabriel-vasile/mimetype",
-      "stars": 2033,
+      "stars": 2034,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -886,6 +886,20 @@
         "title": "Restore hardware AES path for MSVC ARM64",
         "url": "https://github.com/DLTcollab/sse2neon/pull/775",
         "merged_at": "2026-09-13T14:39:10Z"
+      }
+    },
+    {
+      "name": "wneessen/go-mail",
+      "url": "https://github.com/wneessen/go-mail",
+      "stars": 1530,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "wneessen/go-mail",
+        "number": 637,
+        "title": "fix: preserve EML attachment filenames with MIME parameter parsing",
+        "url": "https://github.com/wneessen/go-mail/pull/637",
+        "merged_at": "2026-12-26T12:00:13Z"
       }
     },
     {
@@ -1087,7 +1101,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 841,
+      "stars": 855,
       "language": "Python",
       "merged": 6,
       "latest": {
@@ -1269,7 +1283,7 @@
     {
       "name": "ndycode/oc-codex-multi-auth",
       "url": "https://github.com/ndycode/oc-codex-multi-auth",
-      "stars": 219,
+      "stars": 220,
       "language": "TypeScript",
       "merged": 2,
       "latest": {
@@ -1590,6 +1604,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "repository": "wneessen/go-mail",
+      "number": 637,
+      "title": "fix: preserve EML attachment filenames with MIME parameter parsing",
+      "url": "https://github.com/wneessen/go-mail/pull/637",
+      "merged_at": "2026-12-26T12:00:13Z"
+    },
     {
       "repository": "HappyFox001/CleanJepa",
       "number": 265,
