@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
 <title id="title">GitHub, in context.</title>
-<desc id="desc">Public calendar contributions from 2026-07-01 to 2026-12-25: 1110. Code composition by GitHub language bytes: {&quot;Rust&quot;: 5544346, &quot;TypeScript&quot;: 5225390, &quot;Java&quot;: 1087004, &quot;HTML&quot;: 926253, &quot;Svelte&quot;: 869795, &quot;C#&quot;: 632327, &quot;CSS&quot;: 550358, &quot;JavaScript&quot;: 521997, &quot;Python&quot;: 205701, &quot;PowerShell&quot;: 82743, &quot;SCSS&quot;: 58566, &quot;C++&quot;: 30635, &quot;Shell&quot;: 24859, &quot;C&quot;: 24101, &quot;Kotlin&quot;: 3408, &quot;Batchfile&quot;: 1575, &quot;Ruby&quot;: 1431, &quot;Swift&quot;: 1234, &quot;Go&quot;: 611, &quot;Dockerfile&quot;: 179}. Current month is partial. Language bytes are not proficiency.</desc>
+<desc id="desc">Public calendar contributions from 2026-07-01 to 2026-12-26: 1112. Code composition by GitHub language bytes: {&quot;Rust&quot;: 5544346, &quot;TypeScript&quot;: 5225390, &quot;Java&quot;: 1087004, &quot;HTML&quot;: 926253, &quot;Svelte&quot;: 869795, &quot;C#&quot;: 632327, &quot;CSS&quot;: 550358, &quot;JavaScript&quot;: 521997, &quot;Python&quot;: 205701, &quot;PowerShell&quot;: 82743, &quot;SCSS&quot;: 58566, &quot;C++&quot;: 30635, &quot;Shell&quot;: 24859, &quot;C&quot;: 24101, &quot;Kotlin&quot;: 3408, &quot;Batchfile&quot;: 1575, &quot;Ruby&quot;: 1431, &quot;Swift&quot;: 1234, &quot;Go&quot;: 611, &quot;Dockerfile&quot;: 179}. Current month is partial. Language bytes are not proficiency.</desc>
 <rect width="1200" height="460" rx="24" fill="#10151c"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="36" y="49" font-size="14" fill="#c5f277" font-weight="700" letter-spacing="1.6">ACTIVITY / CODE COMPOSITION</text>
 <text x="36" y="96" font-size="34" fill="#f2f5f0" font-weight="700" >GitHub, in context.</text>
-<text x="1164" y="48" font-size="13" fill="#a2adba" font-weight="400" text-anchor="end">UPDATED 2026-12-25</text>
+<text x="1164" y="48" font-size="13" fill="#a2adba" font-weight="400" text-anchor="end">UPDATED 2026-12-26</text>
 <text x="36" y="145" font-size="21" fill="#f2f5f0" font-weight="600" >Visible contributions</text>
-<text x="36" y="176" font-size="16" fill="#a2adba" font-weight="400" >1,110 contributions  /  68 active days</text>
+<text x="36" y="176" font-size="16" fill="#a2adba" font-weight="400" >1,112 contributions  /  68 active days</text>
 <path d="M69 347H578" stroke="#2a3542"/>
 <text x="59" y="352" font-size="12" fill="#a2adba" font-weight="400" text-anchor="end">0</text>
 <path d="M69 286H578" stroke="#2a3542"/>
@@ -23,14 +23,14 @@
 <rect x="246.00" y="305.62" width="60.00" height="41.38" rx="5" fill="#c5f277" opacity="1"><title>2026-09: 173 contributions</title></rect>
 <text x="276.0" y="295.62" font-size="14" fill="#f2f5f0" font-weight="600" text-anchor="middle">173</text>
 <text x="276.0" y="373" font-size="14" fill="#a2adba" font-weight="400" text-anchor="middle">Sep</text>
-<rect x="328.00" y="226.67" width="60.00" height="120.33" rx="5" fill="#c5f277" opacity="1"><title>2026-10: 503 contributions</title></rect>
-<text x="358.0" y="216.67" font-size="14" fill="#f2f5f0" font-weight="600" text-anchor="middle">503</text>
+<rect x="328.00" y="226.44" width="60.00" height="120.56" rx="5" fill="#c5f277" opacity="1"><title>2026-10: 504 contributions</title></rect>
+<text x="358.0" y="216.44" font-size="14" fill="#f2f5f0" font-weight="600" text-anchor="middle">504</text>
 <text x="358.0" y="373" font-size="14" fill="#a2adba" font-weight="400" text-anchor="middle">Oct</text>
 <rect x="410.00" y="335.76" width="60.00" height="11.24" rx="5" fill="#c5f277" opacity="1"><title>2026-11: 47 contributions</title></rect>
 <text x="440.0" y="325.76" font-size="14" fill="#f2f5f0" font-weight="600" text-anchor="middle">47</text>
 <text x="440.0" y="373" font-size="14" fill="#a2adba" font-weight="400" text-anchor="middle">Nov</text>
-<rect x="492.00" y="255.38" width="60.00" height="91.62" rx="5" fill="#c5f277" opacity="0.5"><title>2026-12: 383 contributions</title></rect>
-<text x="522.0" y="245.38" font-size="14" fill="#f2f5f0" font-weight="600" text-anchor="middle">383</text>
+<rect x="492.00" y="255.14" width="60.00" height="91.86" rx="5" fill="#c5f277" opacity="0.5"><title>2026-12: 384 contributions</title></rect>
+<text x="522.0" y="245.14" font-size="14" fill="#f2f5f0" font-weight="600" text-anchor="middle">384</text>
 <text x="522.0" y="373" font-size="14" fill="#a2adba" font-weight="400" text-anchor="middle">Dec*</text>
 <text x="36" y="404" font-size="14" fill="#a2adba" font-weight="400" >Public calendar  ·  *Current month so far</text>
 <path d="M607 131V412" stroke="#2a3542"/>
