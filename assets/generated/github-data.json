@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "period_start": "2026-07-01",
   "contribution_source": "https://github.com/yuefdev?tab=overview",
   "contribution_scope": "Counts visible on the public GitHub calendar; current month is partial. These can include anonymized private counts if enabled by the profile owner.",
@@ -8,12 +8,12 @@
     "2026-07": 0,
     "2026-08": 4,
     "2026-09": 173,
-    "2026-10": 504,
+    "2026-10": 502,
     "2026-11": 47,
-    "2026-12": 384
+    "2026-12": 386
   },
   "total_contributions": 1112,
-  "active_days": 68,
+  "active_days": 69,
   "language_scope": "GitHub language bytes across owned public, non-fork repositories with detected languages. Includes vendored or generated code counted by GitHub. Not a proficiency score.",
   "language_repositories": [
     "yuefdev/agent-lcd",
@@ -36,6 +36,7 @@
     "yuefdev/tidecut",
     "yuefdev/tr-slugify",
     "yuefdev/unlostfpsarttirma",
+    "yuefdev/winrust-smooth",
     "yuefdev/yuefdev.github.io"
   ],
   "language_bytes": {
@@ -48,7 +49,7 @@
     "CSS": 550358,
     "JavaScript": 521997,
     "Python": 205701,
-    "PowerShell": 82743,
+    "PowerShell": 93437,
     "SCSS": 58566,
     "C++": 30635,
     "Shell": 24859,
