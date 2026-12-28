@@ -3,7 +3,7 @@
 <!-- OSS:START -->
 ## Accepted upstream · 2026-12-28
 
-**253 merged PRs across 114 external projects**, out of **282 total public merged PRs** including my own repositories.
+**254 merged PRs across 114 external projects**, out of **283 total public merged PRs** including my own repositories.
 
 ## Featured accepted contributions
 
@@ -11,20 +11,20 @@ Projects are ordered by GitHub stars. Each link below is an actual merged PR; st
 
 | Project | Stars | Merged PRs | Latest accepted change |
 | --- | ---: | ---: | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 330,497 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,297 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 91,404 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 66,257 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
-| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,959 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,416 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 330,730 | 1 | [fix: resolve OpenCode source imports and installed skills paths (#3115)](https://github.com/affaan-m/ECC/pull/3115) |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,344 | 1 | [Fix typo in riscv64a23-unknown-linux-gnu platform docs (#162722)](https://github.com/rust-lang/rust/pull/162722) |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 91,462 | 1 | [fix: refresh once-a-day marker files on Windows (#4047)](https://github.com/rtk-ai/rtk/pull/4047) |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 66,280 | 1 | [fix(proxy): allow model instances in LiteLLM_EndUserTable validation (#41677)](https://github.com/BerriAI/litellm/pull/41677) |
+| [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 61,967 | 1 | [Add yuefdev/ssd-sentinel to System tools (#3166)](https://github.com/rust-unofficial/awesome-rust/pull/3166) |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,422 | 1 | [TEI writer: use rend, not rendition, on milestone (#11873)](https://github.com/jgm/pandoc/pull/11873) |
 
 ## Latest upstream merges
 
+- **2026-12-28** · [duke-git/lancet #466](https://github.com/duke-git/lancet/pull/466) — fix(package): \[datetime\] keep BeginOfDay on the requested date
 - **2026-12-26** · [wneessen/go-mail #637](https://github.com/wneessen/go-mail/pull/637) — fix: preserve EML attachment filenames with MIME parameter parsing
 - **2026-12-23** · [HappyFox001/CleanJepa #265](https://github.com/HappyFox001/CleanJepa/pull/265) — fix(eval): reject non-finite features before ranking
 - **2026-12-22** · [neuml/txtai #1942](https://github.com/neuml/txtai/pull/1942) — Preserve large integer IDs when a Tabular record omits an ID
 - **2026-12-20** · [go-echarts/go-echarts #611](https://github.com/go-echarts/go-echarts/pull/611) — fix(opts): marshal toolboxes with only custom tools
-- **2026-12-19** · [gocarina/gocsv #346](https://github.com/gocarina/gocsv/pull/346) — Reject invalid callbacks before starting CSV decoding
 <!-- OSS:END -->
 
 ## Automatic updates and verification
