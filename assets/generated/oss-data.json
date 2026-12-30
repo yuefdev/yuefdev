@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
   "total_merged": 284,
   "upstream_merged": 254,
@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 331681,
+      "stars": 331770,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122457,
+      "stars": 122472,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 91697,
+      "stars": 91724,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 66370,
+      "stars": 66377,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 62022,
+      "stars": 62027,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -79,7 +79,7 @@
     {
       "name": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47443,
+      "stars": 47446,
       "language": "Haskell",
       "merged": 1,
       "latest": {
@@ -107,7 +107,7 @@
     {
       "name": "immerjs/immer",
       "url": "https://github.com/immerjs/immer",
-      "stars": 28995,
+      "stars": 28994,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24583,
+      "stars": 24584,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -149,7 +149,7 @@
     {
       "name": "air-verse/air",
       "url": "https://github.com/air-verse/air",
-      "stars": 24220,
+      "stars": 24221,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21614,
+      "stars": 21615,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16995,
+      "stars": 17003,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -242,6 +242,20 @@
         "title": "rust: derive Serialize and Deserialize for OfflineW2vBertCtcModelConfig",
         "url": "https://github.com/k2-fsa/sherpa-onnx/pull/4382",
         "merged_at": "2026-12-04T07:25:34Z"
+      }
+    },
+    {
+      "name": "mikefarah/yq",
+      "url": "https://github.com/mikefarah/yq",
+      "stars": 16526,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "mikefarah/yq",
+        "number": 2862,
+        "title": "fix: remove entries in map_values when the expression returns nothing",
+        "url": "https://github.com/mikefarah/yq/pull/2862",
+        "merged_at": "2026-10-20T22:27:57Z"
       }
     },
     {
@@ -256,20 +270,6 @@
         "title": "fix(flex): propagate NaN through max pooling",
         "url": "https://github.com/tracel-ai/burn/pull/5662",
         "merged_at": "2026-09-15T15:33:33Z"
-      }
-    },
-    {
-      "name": "mikefarah/yq",
-      "url": "https://github.com/mikefarah/yq",
-      "stars": 16523,
-      "language": "Go",
-      "merged": 1,
-      "latest": {
-        "repository": "mikefarah/yq",
-        "number": 2862,
-        "title": "fix: remove entries in map_values when the expression returns nothing",
-        "url": "https://github.com/mikefarah/yq/pull/2862",
-        "merged_at": "2026-10-20T22:27:57Z"
       }
     },
     {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14313,
+      "stars": 14319,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14161,
+      "stars": 14163,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -345,7 +345,7 @@
     {
       "name": "orhun/git-cliff",
       "url": "https://github.com/orhun/git-cliff",
-      "stars": 12527,
+      "stars": 12528,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -429,7 +429,7 @@
     {
       "name": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": 7405,
+      "stars": 7408,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6806,
+      "stars": 6811,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -541,7 +541,7 @@
     {
       "name": "agentclientprotocol/agent-client-protocol",
       "url": "https://github.com/agentclientprotocol/agent-client-protocol",
-      "stars": 4968,
+      "stars": 4970,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -555,7 +555,7 @@
     {
       "name": "olekukonko/tablewriter",
       "url": "https://github.com/olekukonko/tablewriter",
-      "stars": 4832,
+      "stars": 4831,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -737,7 +737,7 @@
     {
       "name": "raspberrypi/rpi-imager",
       "url": "https://github.com/raspberrypi/rpi-imager",
-      "stars": 2722,
+      "stars": 2723,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -891,7 +891,7 @@
     {
       "name": "wneessen/go-mail",
       "url": "https://github.com/wneessen/go-mail",
-      "stars": 1531,
+      "stars": 1533,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1045,7 +1045,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 966,
+      "stars": 979,
       "language": "Python",
       "merged": 6,
       "latest": {
@@ -1171,7 +1171,7 @@
     {
       "name": "antchfx/xpath",
       "url": "https://github.com/antchfx/xpath",
-      "stars": 743,
+      "stars": 744,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -1337,6 +1337,20 @@
       }
     },
     {
+      "name": "onurbaydas/VirtoMir",
+      "url": "https://github.com/onurbaydas/VirtoMir",
+      "stars": 34,
+      "language": "Go",
+      "merged": 1,
+      "latest": {
+        "repository": "onurbaydas/VirtoMir",
+        "number": 8,
+        "title": "test: cover UI formatting boundaries",
+        "url": "https://github.com/onurbaydas/VirtoMir/pull/8",
+        "merged_at": "2026-10-17T22:20:08Z"
+      }
+    },
+    {
       "name": "wmentor/go-magnetar",
       "url": "https://github.com/wmentor/go-magnetar",
       "stars": 34,
@@ -1348,20 +1362,6 @@
         "title": "fix(help): return markdown through command output",
         "url": "https://github.com/wmentor/go-magnetar/pull/150",
         "merged_at": "2026-10-18T06:27:49Z"
-      }
-    },
-    {
-      "name": "onurbaydas/VirtoMir",
-      "url": "https://github.com/onurbaydas/VirtoMir",
-      "stars": 33,
-      "language": "Go",
-      "merged": 1,
-      "latest": {
-        "repository": "onurbaydas/VirtoMir",
-        "number": 8,
-        "title": "test: cover UI formatting boundaries",
-        "url": "https://github.com/onurbaydas/VirtoMir/pull/8",
-        "merged_at": "2026-10-17T22:20:08Z"
       }
     },
     {
