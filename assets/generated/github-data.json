@@ -1,16 +1,16 @@
 {
   "username": "yuefdev",
-  "updated": "2026-12-31",
-  "period_start": "2026-07-01",
+  "updated": "2027-01-01",
+  "period_start": "2026-08-01",
   "contribution_source": "https://github.com/yuefdev?tab=overview",
   "contribution_scope": "Counts visible on the public GitHub calendar; current month is partial. These can include anonymized private counts if enabled by the profile owner.",
   "contributions": {
-    "2026-07": 0,
     "2026-08": 4,
     "2026-09": 173,
     "2026-10": 501,
     "2026-11": 47,
-    "2026-12": 395
+    "2026-12": 395,
+    "2027-01": 0
   },
   "total_contributions": 1120,
   "active_days": 72,
