@@ -1,6 +1,6 @@
 {
   "username": "yuefdev",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "scope": "All-time public merged PRs authored by yuefdev. Upstream excludes repositories owned by yuefdev. Featured projects are ordered by GitHub stars, not a measure of contribution size.",
   "total_merged": 284,
   "upstream_merged": 254,
@@ -9,7 +9,7 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 333074,
+      "stars": 333178,
       "language": "JavaScript",
       "merged": 1,
       "latest": {
@@ -23,7 +23,7 @@
     {
       "name": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
-      "stars": 122738,
+      "stars": 122755,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -37,7 +37,7 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 92108,
+      "stars": 92158,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -51,7 +51,7 @@
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 66512,
+      "stars": 66520,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -65,7 +65,7 @@
     {
       "name": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
-      "stars": 62146,
+      "stars": 62150,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -93,7 +93,7 @@
     {
       "name": "agno-agi/agno",
       "url": "https://github.com/agno-agi/agno",
-      "stars": 43673,
+      "stars": 43672,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -121,7 +121,7 @@
     {
       "name": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": 24586,
+      "stars": 24588,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -177,7 +177,7 @@
     {
       "name": "huggingface/candle",
       "url": "https://github.com/huggingface/candle",
-      "stars": 21635,
+      "stars": 21637,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -191,7 +191,7 @@
     {
       "name": "qax-os/excelize",
       "url": "https://github.com/qax-os/excelize",
-      "stars": 21201,
+      "stars": 21200,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -205,7 +205,7 @@
     {
       "name": "go-playground/validator",
       "url": "https://github.com/go-playground/validator",
-      "stars": 20256,
+      "stars": 20255,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -233,7 +233,7 @@
     {
       "name": "k2-fsa/sherpa-onnx",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 17091,
+      "stars": 17093,
       "language": "C++",
       "merged": 1,
       "latest": {
@@ -275,7 +275,7 @@
     {
       "name": "PuerkitoBio/goquery",
       "url": "https://github.com/PuerkitoBio/goquery",
-      "stars": 15001,
+      "stars": 15000,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -289,7 +289,7 @@
     {
       "name": "anomalyco/opentui",
       "url": "https://github.com/anomalyco/opentui",
-      "stars": 14361,
+      "stars": 14366,
       "language": "TypeScript",
       "merged": 1,
       "latest": {
@@ -303,7 +303,7 @@
     {
       "name": "python-pillow/Pillow",
       "url": "https://github.com/python-pillow/Pillow",
-      "stars": 14183,
+      "stars": 14184,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -359,7 +359,7 @@
     {
       "name": "go-resty/resty",
       "url": "https://github.com/go-resty/resty",
-      "stars": 11838,
+      "stars": 11837,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -373,7 +373,7 @@
     {
       "name": "sqlfluff/sqlfluff",
       "url": "https://github.com/sqlfluff/sqlfluff",
-      "stars": 10088,
+      "stars": 10089,
       "language": "Python",
       "merged": 1,
       "latest": {
@@ -415,7 +415,7 @@
     {
       "name": "shopspring/decimal",
       "url": "https://github.com/shopspring/decimal",
-      "stars": 7543,
+      "stars": 7542,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -443,7 +443,7 @@
     {
       "name": "OHF-Voice/piper1-gpl",
       "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "stars": 6872,
+      "stars": 6876,
       "language": "C++",
       "merged": 2,
       "latest": {
@@ -457,7 +457,7 @@
     {
       "name": "caarlos0/env",
       "url": "https://github.com/caarlos0/env",
-      "stars": 6378,
+      "stars": 6377,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -485,7 +485,7 @@
     {
       "name": "pterm/pterm",
       "url": "https://github.com/pterm/pterm",
-      "stars": 5579,
+      "stars": 5578,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -499,7 +499,7 @@
     {
       "name": "duke-git/lancet",
       "url": "https://github.com/duke-git/lancet",
-      "stars": 5305,
+      "stars": 5304,
       "language": "Go",
       "merged": 48,
       "latest": {
@@ -513,7 +513,7 @@
     {
       "name": "dromara/carbon",
       "url": "https://github.com/dromara/carbon",
-      "stars": 5223,
+      "stars": 5222,
       "language": "Go",
       "merged": 3,
       "latest": {
@@ -583,7 +583,7 @@
     {
       "name": "go-ozzo/ozzo-validation",
       "url": "https://github.com/go-ozzo/ozzo-validation",
-      "stars": 4165,
+      "stars": 4164,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -611,7 +611,7 @@
     {
       "name": "tox-dev/tox",
       "url": "https://github.com/tox-dev/tox",
-      "stars": 3993,
+      "stars": 3994,
       "language": "Python",
       "merged": 4,
       "latest": {
@@ -639,7 +639,7 @@
     {
       "name": "go-ini/ini",
       "url": "https://github.com/go-ini/ini",
-      "stars": 3539,
+      "stars": 3538,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -667,7 +667,7 @@
     {
       "name": "sonos/tract",
       "url": "https://github.com/sonos/tract",
-      "stars": 3184,
+      "stars": 3185,
       "language": "Rust",
       "merged": 10,
       "latest": {
@@ -695,7 +695,7 @@
     {
       "name": "montanaflynn/stats",
       "url": "https://github.com/montanaflynn/stats",
-      "stars": 3044,
+      "stars": 3043,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -723,7 +723,7 @@
     {
       "name": "spf13/pflag",
       "url": "https://github.com/spf13/pflag",
-      "stars": 2795,
+      "stars": 2794,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -765,7 +765,7 @@
     {
       "name": "alexflint/go-arg",
       "url": "https://github.com/alexflint/go-arg",
-      "stars": 2302,
+      "stars": 2301,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -807,7 +807,7 @@
     {
       "name": "gabriel-vasile/mimetype",
       "url": "https://github.com/gabriel-vasile/mimetype",
-      "stars": 2033,
+      "stars": 2032,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -835,7 +835,7 @@
     {
       "name": "huandu/go-sqlbuilder",
       "url": "https://github.com/huandu/go-sqlbuilder",
-      "stars": 1734,
+      "stars": 1733,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -849,7 +849,7 @@
     {
       "name": "gophertools/requests",
       "url": "https://github.com/gophertools/requests",
-      "stars": 1667,
+      "stars": 1666,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -863,7 +863,7 @@
     {
       "name": "gookit/color",
       "url": "https://github.com/gookit/color",
-      "stars": 1611,
+      "stars": 1610,
       "language": "Go",
       "merged": 4,
       "latest": {
@@ -891,7 +891,7 @@
     {
       "name": "wneessen/go-mail",
       "url": "https://github.com/wneessen/go-mail",
-      "stars": 1534,
+      "stars": 1533,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -905,7 +905,7 @@
     {
       "name": "bits-and-blooms/bitset",
       "url": "https://github.com/bits-and-blooms/bitset",
-      "stars": 1517,
+      "stars": 1516,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -933,7 +933,7 @@
     {
       "name": "huandu/xstrings",
       "url": "https://github.com/huandu/xstrings",
-      "stars": 1412,
+      "stars": 1411,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -947,7 +947,7 @@
     {
       "name": "mvdan/xurls",
       "url": "https://github.com/mvdan/xurls",
-      "stars": 1270,
+      "stars": 1269,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -975,7 +975,7 @@
     {
       "name": "gookit/validate",
       "url": "https://github.com/gookit/validate",
-      "stars": 1167,
+      "stars": 1166,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -989,7 +989,7 @@
     {
       "name": "paulmach/orb",
       "url": "https://github.com/paulmach/orb",
-      "stars": 1147,
+      "stars": 1146,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1003,7 +1003,7 @@
     {
       "name": "HappyFox001/CleanJepa",
       "url": "https://github.com/HappyFox001/CleanJepa",
-      "stars": 1065,
+      "stars": 1066,
       "language": "Python",
       "merged": 6,
       "latest": {
@@ -1059,7 +1059,7 @@
     {
       "name": "cloudwego/sonic-rs",
       "url": "https://github.com/cloudwego/sonic-rs",
-      "stars": 960,
+      "stars": 961,
       "language": "Rust",
       "merged": 1,
       "latest": {
@@ -1073,7 +1073,7 @@
     {
       "name": "ohler55/ojg",
       "url": "https://github.com/ohler55/ojg",
-      "stars": 959,
+      "stars": 958,
       "language": "Go",
       "merged": 6,
       "latest": {
@@ -1171,7 +1171,7 @@
     {
       "name": "antchfx/xpath",
       "url": "https://github.com/antchfx/xpath",
-      "stars": 744,
+      "stars": 743,
       "language": "Go",
       "merged": 2,
       "latest": {
@@ -1199,7 +1199,7 @@
     {
       "name": "mattn/go-runewidth",
       "url": "https://github.com/mattn/go-runewidth",
-      "stars": 734,
+      "stars": 733,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1227,7 +1227,7 @@
     {
       "name": "wI2L/jsondiff",
       "url": "https://github.com/wI2L/jsondiff",
-      "stars": 633,
+      "stars": 632,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1255,7 +1255,7 @@
     {
       "name": "gookit/config",
       "url": "https://github.com/gookit/config",
-      "stars": 585,
+      "stars": 584,
       "language": "Go",
       "merged": 1,
       "latest": {
@@ -1339,7 +1339,7 @@
     {
       "name": "onurbaydas/VirtoMir",
       "url": "https://github.com/onurbaydas/VirtoMir",
-      "stars": 36,
+      "stars": 37,
       "language": "Go",
       "merged": 1,
       "latest": {
